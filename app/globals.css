@@ -726,11 +726,12 @@ section,
 
   object-fit: cover;
 
+  /* Adjust face positioning */
+  object-position: 50% 35%;
+
   border-radius: 50%;
 
-  border:
-    2px solid
-    rgba(41, 40, 36, 0.68);
+  border: 2px solid rgba(41, 40, 36, 0.68);
 
   filter: saturate(0.92);
 
