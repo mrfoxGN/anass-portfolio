@@ -1,0 +1,44 @@
+
+#home > .photo:not(.foreground) { z-index:-4 }
+#home .ink-current {
+  position:absolute;
+  inset:0;
+  z-index:-3;
+  pointer-events:none;
+  transition:transform .52s ease-out;
+}
+#home .ink-current > .ink-tile {
+  position:absolute;
+  top:0;
+  left:0;
+  aspect-ratio:1;
+  opacity:0;
+}
+@media(prefers-reduced-motion:reduce){
+  #home .ink-current {transition:none}
+}
+#home > .photo.foreground {
+  z-index:-2;
+  pointer-events:none;
+  mask:url('/ink-outline.svg') center 25% / cover no-repeat;
+}
+@media(max-aspect-ratio:6/5) {
+  #home > .photo.foreground { mask-position:50% 28% }
+}
+
+
+/* INK RENDERING V3 */
+
+#home .ink-current > .ink-tile {
+  display: block;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Keep the original portrait layering and
+   illustration trajectories unchanged. */
+

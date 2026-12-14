@@ -1,0 +1,425 @@
+/* WORK — isolated editorial design. No global selectors. */
+#work.work-index {
+  --work-bg: #f6f5f2;
+  --work-ink: #1b1c1a;
+  --work-muted: #66675f;
+  --work-line: #cfcec8;
+  position: relative; isolation: isolate; display: block;
+  width: 100%; max-width: none; height: auto; min-height: 0;
+  box-sizing: border-box; padding: clamp(78px, 8vw, 144px) 0;
+  background: var(--work-bg); color: var(--work-ink);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+/* Preserve the existing full-bleed technique without changing .paper. */
+#work.work-index::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--work-bg); box-shadow: 0 0 0 100vmax var(--work-bg);
+  clip-path: inset(0 -100vmax); pointer-events: none;
+}
+#work .work-index-inner { width: min(88%, 1360px); margin: 0 auto; }
+#work .work-intro {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, 24%);
+  gap: clamp(25px, 4vw, 70px); align-items: end;
+  margin: 0 0 clamp(42px, 5vw, 82px); padding: 0; background: transparent;
+}
+#work #work-title {
+  margin: 0; padding: 0; font-family: inherit;
+  font-size: clamp(44px, 5.4vw, 96px); font-weight: 400;
+  line-height: .99; letter-spacing: -.068em; text-transform: none;
+  color: var(--work-ink);
+}
+#work .work-intro > p {
+  max-width: 260px; margin: 0 0 3px; font-size: clamp(14px, 1.1vw, 18px);
+  line-height: 1.65; letter-spacing: -.015em; color: var(--work-muted);
+}
+#work .work-list { display: block; list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--work-line); }
+#work .work-item { display: block; list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--work-line); }
+#work .work-row {
+  appearance: none; position: relative; display: grid;
+  grid-template-columns: 38px minmax(0,1fr) minmax(150px,25%) 46px;
+  align-items: center; gap: clamp(12px, 2vw, 32px);
+  width: 100%; min-height: clamp(106px, 9vw, 146px);
+  box-sizing: border-box; padding: 24px 0; margin: 0;
+  border: 0; border-radius: 0; background: transparent; box-shadow: none;
+  color: inherit; text-align: left; font: inherit; cursor: pointer;
+}
+#work .work-no { font: 11px/1.3 monospace; color: #777970; }
+#work .work-name {
+  display: block; min-width: 0; font-size: clamp(30px, 3.85vw, 70px);
+  font-weight: 400; line-height: 1.05; letter-spacing: -.057em;
+  color: var(--work-ink); overflow-wrap: anywhere;
+  transition: transform .48s cubic-bezier(.22,1,.36,1), opacity .3s ease;
+}
+#work .work-category {
+  display: block; max-width: 230px; font-size: clamp(13px, 1vw, 16px);
+  line-height: 1.5; color: var(--work-muted); transition: color .3s ease;
+}
+#work .work-arrow {
+  position: relative; isolation: isolate; display: grid; place-items: center;
+  width: 46px; height: 46px; color: var(--work-ink);
+  transition: color .28s ease, transform .45s cubic-bezier(.22,1,.36,1);
+}
+#work .work-arrow::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  border-radius: 50%; background: var(--work-ink); transform: scale(0);
+  transition: transform .42s cubic-bezier(.22,1,.36,1);
+}
+#work .work-arrow svg { display: block; width: 20px; height: 20px; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #work .work-list:has(.work-row:hover) .work-row:not(:hover) .work-name { opacity: .45; }
+  #work .work-row:hover .work-name { transform: translate3d(9px,0,0); }
+  #work .work-row:hover .work-category { color: var(--work-ink); }
+  #work .work-row:hover .work-arrow { color: var(--work-bg); transform: rotate(8deg); }
+  #work .work-row:hover .work-arrow::before { transform: scale(1); }
+}
+#work .work-row:focus-visible { outline: 2px solid var(--work-ink); outline-offset: -3px; }
+#work .work-item[data-open="true"] .work-arrow { color: var(--work-bg); transform: rotate(135deg); }
+#work .work-item[data-open="true"] .work-arrow::before { transform: scale(1); }
+#work .work-detail {
+  display: grid; grid-template-columns: minmax(0,1fr) minmax(150px,25%);
+  gap: 36px; padding: 0 78px 34px 68px;
+}
+#work .work-detail[hidden] { display: none !important; }
+#work .work-summary { max-width: 580px; margin: 0 0 12px; font-size: clamp(16px,1.45vw,22px); line-height: 1.55; }
+#work .work-details-text { max-width: 580px; margin: 0; font-size: 14px; line-height: 1.65; color: var(--work-muted); }
+#work .work-detail-stack > span { font: 10px monospace; text-transform: uppercase; letter-spacing: .08em; color: var(--work-muted); }
+#work .work-detail-stack > p { margin: 9px 0 0; font-size: 14px; line-height: 1.55; }
+
+/* Temporary typographic preview. Real project artwork will replace this surface. */
+.ag-work-preview {
+  position: fixed; top: 0; left: 0; z-index: 2000; pointer-events: none;
+  width: min(330px, calc(100vw - 32px)); height: 210px;
+  visibility: hidden; opacity: 0;
+  transition: opacity .23s ease, visibility 0s .23s;
+}
+.ag-work-preview[data-visible="true"] { visibility: visible; opacity: 1; transition: opacity .23s ease, visibility 0s; }
+.ag-work-preview-card {
+  position: relative; width: 100%; height: 100%; overflow: hidden;
+  border-radius: 3px; background: #242624; box-shadow: 0 14px 42px #0002;
+  transform: scale(.93); transition: transform .42s cubic-bezier(.22,1,.36,1);
+}
+.ag-work-preview[data-visible="true"] .ag-work-preview-card { transform: scale(1); }
+.ag-work-preview-track { height: 100%; transition: transform .48s cubic-bezier(.76,0,.24,1); }
+.ag-work-preview-slide {
+  position: relative; display: flex; flex-direction: column; justify-content: space-between;
+  isolation: isolate; overflow: hidden; height: 100%; box-sizing: border-box;
+  padding: 19px; background: #242624; color: #f6f5f2; font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.ag-work-preview-theme { font: 10px monospace; letter-spacing: .06em; text-transform: uppercase; color: #b8bbb1; }
+.ag-work-preview-no {
+  position: absolute; right: 17px; top: 16px; z-index: -1;
+  font-size: 125px; font-weight: 400; line-height: 1; letter-spacing: -.10em;
+  color: transparent; -webkit-text-stroke: 1px #666a62; opacity: .55;
+}
+.ag-work-preview-caption { display: flex; align-items: end; justify-content: space-between; gap: 8px; padding-top: 13px; border-top: 1px solid #555850; }
+.ag-work-preview-caption strong { display: block; font-size: 24px; line-height: 1; font-weight: 400; letter-spacing: -.04em; }
+.ag-work-preview-caption small { display: block; margin-top: 8px; font: 10px/1.4 monospace; color: #b8bbb1; }
+.ag-work-preview-caption > span { font-size: 22px; }
+
+@media (max-width: 1000px) {
+  #work .work-index-inner { width: 90%; }
+  #work .work-row { grid-template-columns: 28px minmax(0,1fr) 27% 38px; gap: 14px; }
+  #work .work-arrow { width: 38px; height: 38px; }
+  #work .work-detail { padding-left: 42px; padding-right: 52px; }
+}
+@media (max-width: 760px) {
+  #work.work-index { padding: 65px 0; }
+  #work .work-intro { grid-template-columns: 1fr; gap: 20px; margin-bottom: 40px; }
+  #work #work-title { font-size: clamp(39px, 9vw, 65px); }
+  #work .work-row { grid-template-columns: 23px minmax(0,1fr) 34px; gap: 8px 10px; min-height: 0; padding: 24px 0; }
+  #work .work-name { font-size: clamp(25px, 6.8vw, 43px); letter-spacing: -.045em; }
+  #work .work-category { grid-column: 2; grid-row: 2; font-size: 12px; }
+  #work .work-arrow { grid-column: 3; grid-row: 1 / 3; width: 34px; height: 34px; }
+  #work .work-detail { grid-template-columns: 1fr; gap: 18px; padding: 0 0 26px 33px; }
+}
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) { .ag-work-preview { display: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+  #work .work-name, #work .work-arrow, #work .work-arrow::before, #work .work-category { transition: none !important; }
+}
+
+
+/* ==========================================
+   CINEMATIC PROJECT ARTWORK
+   ========================================== */
+
+.ag-work-preview {
+
+    width: min(
+        400px,
+        calc(100vw - 32px),
+        calc(133.333vh - 42.667px)
+    );
+
+    height: auto;
+    aspect-ratio: 4 / 3;
+
+    pointer-events: none;
+}
+
+.ag-work-preview .ag-work-preview-card {
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+
+    background: #171719;
+
+    box-shadow:
+        0 25px 65px rgba(0,0,0,.20),
+        0 6px 18px rgba(0,0,0,.08);
+}
+
+.ag-work-preview .ag-work-preview-track {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    transition:
+        transform .65s cubic-bezier(.76,0,.24,1);
+}
+
+.ag-work-preview .ag-work-preview-slide {
+
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Full-bleed artwork */
+
+.ag-work-preview .ag-work-artwork {
+
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+
+    background: #171719;
+}
+
+.ag-work-preview .ag-work-artwork img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+
+    margin: 0;
+    padding: 0;
+
+    object-fit: cover;
+    object-position: center;
+
+    transform: scale(1.06);
+
+    user-select: none;
+    pointer-events: none;
+
+    transition:
+        transform .85s cubic-bezier(.16,1,.3,1);
+}
+
+.ag-work-preview[data-visible="true"]
+.ag-work-artwork img {
+
+    transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ag-work-preview .ag-work-artwork img {
+        transform: none;
+        transition: none;
+    }
+}
+
+
+/* Preserve the original Bookstore composition */
+.ag-work-artwork:has(img[src$="/bookstore.webp"]) {
+    background: #103e2f;
+}
+
+.ag-work-artwork img[src$="/bookstore.webp"] {
+    object-fit: contain;
+    transform: none !important;
+}
+
+
+
+/* ABOUT → WORK — FULL WIDTH SEAM */
+
+#work.work-index {
+    background-image: none;
+}
+
+#work.work-index::before {
+    background-image: none;
+}
+
+#work.work-index::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: clamp(44px, 4vw, 76px);
+
+    --ag-seam: linear-gradient(
+        to bottom,
+        #191a1d 0%,
+        #353638 20%,
+        #858584 45%,
+        #d6d5d2 75%,
+        #f6f5f2 100%
+    );
+
+    background: var(--ag-seam);
+
+    border-image: var(--ag-seam) 0 fill / 0 / 0 100vmax;
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+
+
+/* ==========================================
+   DEVUP — EDITORIAL CASE STUDY
+   ========================================== */
+
+#work .work-devup-content {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    max-width: 690px;
+}
+
+#work .work-devup-label {
+    display: block;
+    margin-bottom: 16px;
+
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: .1em;
+
+    color: #777970;
+}
+
+#work .work-devup-overview h3 {
+    margin: 0 0 18px;
+
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -.06em;
+
+    color: #191a18;
+}
+
+#work .work-devup-overview .work-summary {
+    margin: 0;
+
+    font-size: clamp(17px, 1.3vw, 23px);
+    line-height: 1.65;
+    letter-spacing: -.025em;
+}
+
+#work .work-devup-contribution,
+#work .work-devup-highlights {
+    padding-top: 25px;
+    border-top: 1px solid #d6d5cf;
+}
+
+#work .work-devup-contribution h4 {
+    margin: 0 0 12px;
+
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -.025em;
+}
+
+#work .work-devup-contribution p,
+#work .work-devup-highlights p {
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 1.8;
+    color: #62645e;
+}
+
+/* Structured technology stack */
+
+#work .work-devup-stack {
+    align-self: start;
+    min-width: 0;
+}
+
+#work .work-devup-stack > .work-devup-label {
+    margin-bottom: 24px;
+}
+
+#work .work-devup-stack-row {
+    padding: 16px 0;
+    border-top: 1px solid #d6d5cf;
+}
+
+#work .work-devup-stack-row > span {
+    display: block;
+    margin-bottom: 7px;
+
+    font-size: 11px;
+    color: #777970;
+}
+
+#work .work-devup-stack-row > p {
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 1.6;
+    letter-spacing: -.015em;
+
+    color: #191a18;
+}
+
+@media (max-width: 760px) {
+    #work .work-devup-content {
+        gap: 26px;
+    }
+
+    #work .work-devup-stack {
+        margin-top: 20px;
+    }
+}
+
+
+
+/* Natural editorial typography */
+
+#work .work-devup-label {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: none;
+    letter-spacing: -.015em;
+    color: #65665f;
+    margin-bottom: 14px;
+}
+

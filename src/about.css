@@ -1,0 +1,4243 @@
+#about{position:relative;isolation:isolate;margin:0 -10vw;padding:0;background:#191a1d;color:white}
+#about .ag-stage{position:relative;isolation:isolate;overflow:clip}
+#about .ag-world{position:absolute;inset:0;overflow:hidden;pointer-events:none;isolation:isolate;
+ background:radial-gradient(ellipse 83% 49% at 61% 49%,#4b4c50 0%,#303135 56%,#191a1d 100%)}
+#about .ag-world:before{content:"";position:absolute;inset:0;opacity:.43;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='357' height='301'%3E%3Cpath d='M16 80h1m31 21h2m60 54h1m42 71h1M184 26h1M91 61h1M298 13h2M335 74h1M267 225h1M311 169h1M40 287h1M245 284h2M203 132h1M318 264h1' stroke='white' stroke-linecap='round'/%3E%3C/svg%3E");
+ mask-image:linear-gradient(transparent,#000 18%,#000 53%,transparent 78%)}
+
+#about .ag-stage{height:100svh;min-height:740px}
+#about .ag-rise{position:absolute;left:72%;top:27%;width:min(18vw,29svh);aspect-ratio:1;translate:-50% -50%;z-index:1}
+#about .ag-axis,#about .ag-compass,#about .ag-lunar{width:100%;height:100%;display:block}
+#about .ag-lunar{clip-path:circle(47.65% at 49.5% 49.5%)}
+#about .ag-path{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+#about .ag-range{position:absolute;top:27%;width:102.5%;height:56%;z-index:2;mix-blend-mode:screen}
+#about .ag-range img{width:100%;height:100%;display:block;filter:invert(1);mask-image:linear-gradient(transparent,#000b 4%,#0008 33%,#000e 67%,#000b 82%,transparent 99%)}
+#about .ag-flock,#about .ag-flight{position:absolute;inset:0}
+#about .ag-flock{z-index:3;mix-blend-mode:difference}
+#about .ag-flight{height:45%;top:17%}
+#about .ag-flight svg{position:absolute;fill:#ededeb;overflow:visible}
+#about .ag-words{position:absolute;left:21%;top:24%;width:42%;translate:0 -50%;pointer-events:none}
+#about .ag-words h2{font:400 min(7vw,11.8svh)/.96 Arial,Helvetica,sans-serif;letter-spacing:-.075em;margin:0;color:#faf9f5;display:grid}
+#about .ag-words span{grid-area:1/1;display:block;padding:.09em 0 .12em}
+#about .ag-words span+span{display:none}
+#about .ag-note{position:absolute;inset:auto 6% 5% 6%;display:grid;align-items:end;grid-template-columns:1.25fr 1fr auto;gap:4vw}
+#about .ag-note p{font:400 clamp(17px,1.46vw,30px)/1.28 Arial,Helvetica,sans-serif;letter-spacing:-.032em;margin:0;max-width:40ch;text-wrap:pretty}
+#about .ag-note p+p{color:#c3c3c5;font-size:clamp(15px,1.12vw,22px);letter-spacing:-.012em;line-height:1.42}
+#about .ag-links{display:flex;gap:2.25vw;white-space:nowrap;font-size:clamp(15px,1.22vw,24px)}
+#about .ag-links a{padding:14px 0;border-bottom:1px solid #ffffff6e}
+#about .ag-links a:after{display:inline-block;content:"";width:.68em;height:.68em;margin-left:.45em;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M1 13L13 1M2 1H13V12' fill='none' stroke='white' stroke-width='1.5'/%3E%3C/svg%3E");transition:transform .35s}
+#about .ag-links a:is(:hover,:focus-visible):after{transform:translate(3px,-3px)}
+
+
+@media(max-width:1000px),(max-aspect-ratio:6/5){
+  #about .ag-note{grid-template-columns:1fr 1fr;gap:1.4rem 5vw;align-items:start}
+  #about .ag-links{grid-column:1/-1;gap:32px}
+  #about .ag-words{left:18%;top:24%}
+  #about .ag-rise{top:24%}
+  #about .ag-range{height:41%;top:32%}
+}
+@media(max-width:760px){
+  #about{margin-inline:-6vw}
+  #about .ag-stage{min-height:740px}
+  #about .ag-words{left:8%;top:20%;width:62%}
+  #about .ag-words h2{font-size:min(10.9vw,8svh)}
+  #about .ag-rise{width:25vw;left:80%;top:27%}
+  #about .ag-range{width:178%;height:32%;left:-3%;top:31%}
+  #about .ag-path{top:15%;height:62%;width:104%;left:2%}
+  #about .ag-flight{width:136%;height:29%;top:22%}
+  #about .ag-note{display:flex;flex-direction:column;align-items:stretch;gap:14px;bottom:4%;left:7%;right:7%}
+  #about .ag-note p{font-size:clamp(18px,4.7vw,23px)}
+  #about .ag-links{justify-content:space-between;gap:5px}
+}
+/* Under the name and links. Compensate for the existing header scrim. */
+#home > .ag-bridge {
+  position:absolute;inset:auto 0 -1px;height:43%;pointer-events:none;
+  z-index:-1;transform-origin:center bottom;
+  background:linear-gradient(transparent,rgba(25,26,29,.08) 18%,rgba(25,26,29,.52) 53%,rgba(31,32,36,.93) 84%,#26272c 100%);
+}
+@media(max-aspect-ratio:6/5){
+  #home > .ag-bridge{background:linear-gradient(transparent,rgba(25,26,29,.08) 18%,rgba(25,26,29,.52) 53%,rgba(43,45,50,.93) 84%,#36383e)}
+}
+@media(prefers-reduced-motion:reduce){#home > .ag-bridge{transform:scaleY(.76)}}
+
+@media(max-width:760px) and (max-height:775px){
+  #about .ag-note{bottom:2.5%;gap:9px}
+  #about .ag-note p{font-size:17px}
+  #about .ag-note p+p{font-size:14px}
+}
+
+@media(max-aspect-ratio:6/5) and (min-width:761px){
+  #about .ag-path{top:13%;height:68%}
+}
+@media(max-height:699px) and (max-width:760px) and (min-width:340px){
+  #about .ag-note{bottom:1%;gap:7px}
+  #about .ag-range{top:29%;height:31%}
+  #about .ag-note p{font-size:16px}
+}
+@media(min-aspect-ratio:2/1){
+  #about .ag-range{height:60%;top:22%}
+  #about .ag-note p{font-size:min(1.46vw,2.8svh)}
+  #about .ag-note p+p{font-size:min(1.12vw,2.35svh)}
+}
+
+/* Each scene owns one viewport. Oversized content remains reachable. */
+
+body {margin:0}
+
+
+#home,#about .ag-stage {
+  height:100vh;
+  height:100svh;
+}
+
+#home > .ag-bridge {transform:scaleY(.62)}
+main.paper {padding-bottom:0}
+#work,#contact {min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center}
+#work {padding-block:clamp(30px,6vh,96px)}
+#contact nav {width:100%}
+@media(min-width:761px){#work .gallery-grid{grid-template-columns:repeat(3,minmax(0,220px))}}
+@media(max-width:760px){
+ #work .gallery-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+ #work .gallery-cover {aspect-ratio:1.55;font-size:12px}
+ #work .gallery-cover span {padding:5px}
+ #work .gallery-tile {min-width:0;overflow-wrap:anywhere;font-size:15px}
+ #work .gallery-layout fieldset {min-width:0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#about .ag-world {transform:translateZ(0)}
+#about .ag-range {mix-blend-mode:normal}
+#about .ag-range img {visibility:hidden}
+#about .ag-range {mask-image:linear-gradient(transparent,#000b 4%,#0008 33%,#000e 67%,#000b 82%,transparent 99%)}
+#about .ag-range::before {content:"";position:absolute;inset:0;background:#fff;mask-image:linear-gradient(#fff,#fff),url('/atlas.webp');mask-size:100% 100%;mask-mode:alpha,luminance;mask-composite:exclude}
+@supports not (mask-composite:exclude) {
+ #about .ag-range::before{display:none}
+ #about .ag-range{mix-blend-mode:screen;mask:none}
+ #about .ag-range img{visibility:visible}
+}
+#home.scene-away .location svg,#home.scene-away .clean-cursor {animation-play-state:paused}
+#about .ag-stage {min-height:610px}
+#about .ag-words {left:17%;top:23%;width:49%}
+#about .ag-words h2 {font-size:min(6vw,10svh);line-height:.98;overflow:hidden;letter-spacing:-.065em}
+#about .ag-words span {padding:.06em .08em .14em 0}
+#about .ag-words em {display:inline-block;margin-left:.95em;font:italic 1.09em/.98 Georgia,serif;letter-spacing:-.065em}
+#about .ag-path {opacity:.38}
+#about .ag-rise {width:min(19vw,31svh)}
+#about .ag-flock {mix-blend-mode:normal}
+#about .ag-flight {height:36%;top:18%}
+#about .ag-flight svg {fill:#c4c3bf}
+#about .ag-note {bottom:4.8%}
+#about .ag-note p {max-width:38ch;font-size:clamp(16px,1.35vw,26px)}
+@media(prefers-reduced-motion:no-preference){
+ #about .ag-words span+span{display:block;visibility:hidden}
+}
+@media(max-aspect-ratio:6/5),(max-width:1000px){
+ #about .ag-words {left:12%;top:24%;width:55%}
+ #about .ag-words h2 {font-size:min(7.6vw,9svh)}
+ #about .ag-note {bottom:4%;gap:14px 4vw}
+}
+@media(max-width:760px){
+ #about .ag-words {left:7%;top:19%;width:70%}
+ #about .ag-words h2 {font-size:min(10vw,8svh)}
+ #about .ag-words em {margin-left:.42em}
+ #about .ag-rise {width:26vw;left:80%;top:28%}
+ #about .ag-path {top:26%;left:0;width:100%;height:46%}
+ #about .ag-flight {top:23%;height:24%;width:123%}
+ #about .ag-range {top:32%;height:31%;width:167%}
+ #about .ag-note {bottom:3%;gap:10px}
+ #about .ag-note p {font-size:clamp(16px,4.6vw,20px)}
+ #about .ag-note p+p {font-size:14px}
+}
+@media(max-height:720px) and (max-width:1000px){
+ #about .ag-range{top:29%;height:28%}
+ #about .ag-note{bottom:1.5%;gap:6px 20px}
+ #about .ag-links a{padding:10px 0}
+}
+@media(max-width:360px){
+ #about .ag-stage{min-height:630px}
+ #about .ag-note p{font-size:15px}
+ #about .ag-note p+p{font-size:13px}
+ #about .ag-links{font-size:14px}
+}
+@media(min-width:761px) and (max-aspect-ratio:1/1){
+ #about .ag-range {left:-3%;width:137%;height:36%;top:32%}
+ #about .ag-path {top:15%;height:66%}
+}
+
+
+
+/* ABOUT — EDITORIAL PREVIEW V1 */
+
+#about .ag-note.ag-preview {
+  position: absolute;
+
+  left: 8%;
+  right: 8%;
+  bottom: 4.5%;
+
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: clamp(24px, 6vw, 100px);
+
+  z-index: 5;
+}
+
+/* Personal introduction */
+
+#about .ag-preview-content {
+  width: min(100%, 690px);
+}
+
+#about .ag-preview-label {
+  display: block;
+
+  margin-bottom: 13px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: .12em;
+
+  color: #b1b1b4;
+}
+
+#about .ag-note.ag-preview p {
+  max-width: 33ch;
+
+  margin: 0;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(20px, 1.95vw, 34px);
+  font-weight: 400;
+
+  line-height: 1.28;
+  letter-spacing: -.04em;
+
+  color: #f4f4f2;
+}
+
+/* Signature circular button */
+
+#about .ag-preview-button {
+  position: relative;
+  isolation: isolate;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  width: clamp(105px, 9vw, 152px);
+  aspect-ratio: 1;
+
+  padding: 0;
+  overflow: hidden;
+
+  border: 1px solid #e5e5e5;
+  border-radius: 50%;
+
+  background: #ededeb;
+  color: #191a1d;
+
+  text-decoration: none;
+  cursor: pointer;
+
+  transition:
+    color .35s ease,
+    transform .45s cubic-bezier(.22,1,.36,1);
+}
+
+/* Transform-based hover effect.
+   No mouse tracking or JavaScript animation. */
+
+#about .ag-preview-button-fill {
+  position: absolute;
+  inset: -1px;
+
+  border-radius: 50%;
+  background: #35363a;
+
+  transform: translateY(105%);
+
+  transition:
+    transform .55s cubic-bezier(.22,1,.36,1);
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+#about .ag-preview-button-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(13px, 1.1vw, 17px);
+  font-weight: 400;
+
+  line-height: 1.2;
+}
+
+#about .ag-preview-button svg {
+  width: 19px;
+  height: 19px;
+
+  transition:
+    transform .4s cubic-bezier(.22,1,.36,1);
+}
+
+@media (hover: hover) {
+
+  #about .ag-preview-button:hover {
+    color: #fff;
+    transform: scale(1.045);
+  }
+
+  #about .ag-preview-button:hover
+  .ag-preview-button-fill {
+    transform: translateY(0);
+  }
+
+  #about .ag-preview-button:hover svg {
+    transform: translate(3px, -3px);
+  }
+
+}
+
+#about .ag-preview-button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 6px;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+
+  #about .ag-note.ag-preview {
+    left: 7%;
+    right: 7%;
+    bottom: 4%;
+    gap: 24px;
+  }
+
+  #about .ag-note.ag-preview p {
+    font-size: clamp(19px, 2.7vw, 27px);
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+  #about .ag-note.ag-preview {
+    left: 7%;
+    right: 7%;
+    bottom: 5%;
+
+    flex-direction: row;
+    align-items: flex-end;
+
+    gap: 20px;
+  }
+
+  #about .ag-preview-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #about .ag-preview-label {
+    font-size: 9px;
+    margin-bottom: 10px;
+  }
+
+  #about .ag-note.ag-preview p {
+    font-size: clamp(16px, 4.3vw, 22px);
+    line-height: 1.4;
+    letter-spacing: -.025em;
+  }
+
+  #about .ag-preview-button {
+    width: clamp(86px, 23vw, 110px);
+  }
+
+  #about .ag-preview-button-content {
+    font-size: 12px;
+    gap: 7px;
+  }
+
+  #about .ag-preview-button svg {
+    width: 15px;
+    height: 15px;
+  }
+
+}
+
+@media (max-width: 760px) and (max-height: 720px) {
+
+  #about .ag-note.ag-preview {
+    bottom: 3%;
+  }
+
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #about .ag-preview-button,
+  #about .ag-preview-button-fill,
+  #about .ag-preview-button svg {
+    transition: none !important;
+  }
+
+}
+
+
+/* ABOUT MOTION V3 */
+
+/* No forced full-screen GPU promotion. */
+
+#about .ag-world {
+  transform: none;
+}
+
+/* The detailed artwork remains completely static. */
+
+#about .ag-range {
+  animation: none;
+  transition: none;
+}
+
+/* Stable typography. */
+
+#about .ag-words {
+  pointer-events: none;
+}
+
+#about .ag-words h2 {
+  overflow: visible;
+}
+
+#about .ag-words .ag-origin {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+/* Resting composition */
+
+#about .ag-axis {
+  transform: translate(-2%, -3%);
+}
+
+#about .ag-flight {
+  transform: translate(56%, -3%) rotate(1deg);
+}
+
+#about .ag-path {
+  opacity: .38;
+}
+
+/* ==========================================
+   ONE COORDINATED ENTRANCE
+   No scroll scrubbing.
+   No forced pause.
+   No repeated initialization.
+   ========================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+  #about.ag-motion-ready .ag-words {
+    animation:
+      ag-v3-text-enter
+      .85s cubic-bezier(.22, 1, .36, 1)
+      both;
+  }
+
+  #about.ag-motion-ready .ag-axis {
+    animation:
+      ag-v3-moon-enter
+      1.8s cubic-bezier(.16, 1, .3, 1)
+      both;
+  }
+
+  #about.ag-motion-ready .ag-flight {
+    animation:
+      ag-v3-flock-travel
+      2.8s cubic-bezier(.25, .65, .35, 1)
+      both;
+  }
+
+  #about.ag-motion-ready .ag-preview {
+    animation:
+      ag-v3-note-enter
+      .9s cubic-bezier(.22, 1, .36, 1)
+      .12s both;
+  }
+
+}
+
+@keyframes ag-v3-text-enter {
+  from {
+    opacity: .75;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ag-v3-moon-enter {
+  from {
+    transform: translate(2%, 8%);
+  }
+  to {
+    transform: translate(-2%, -3%);
+  }
+}
+
+@keyframes ag-v3-flock-travel {
+  0% {
+    transform: translate(8%, 10%) rotate(2deg);
+  }
+  45% {
+    transform: translate(30%, -8%) rotate(-2deg);
+  }
+  100% {
+    transform: translate(56%, -3%) rotate(1deg);
+  }
+}
+
+@keyframes ag-v3-note-enter {
+  from {
+    transform: translateY(12px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   PREVIEW COMPOSITION
+   Keep the biography beneath the artwork.
+   ========================================== */
+
+#about .ag-note.ag-preview {
+  left: 8%;
+  right: 8%;
+  bottom: 4%;
+
+  align-items: center;
+  gap: clamp(24px, 6vw, 100px);
+}
+
+#about .ag-preview-content {
+  max-width: 620px;
+}
+
+#about .ag-preview-label {
+  font-size: 10px;
+  letter-spacing: .14em;
+  margin-bottom: 14px;
+  color: #bcbcc0;
+}
+
+#about .ag-note.ag-preview p {
+  max-width: 38ch;
+
+  font-size: clamp(19px, 1.65vw, 28px);
+  line-height: 1.35;
+  letter-spacing: -.035em;
+}
+
+/* Slightly more comfortable artwork spacing. */
+
+@media (min-width: 1001px) {
+  #about .ag-range {
+    top: 26%;
+    height: 53%;
+  }
+}
+
+/* Simplified mobile motion. */
+
+@media (max-width: 760px) {
+
+  #about .ag-flight {
+    transform: translate(34%, -3%);
+  }
+
+  #about.ag-motion-ready .ag-flight {
+    animation: none;
+  }
+
+  #about.ag-motion-ready .ag-axis {
+    animation-duration: 1.2s;
+  }
+
+  #about .ag-note.ag-preview p {
+    font-size: clamp(16px, 4.1vw, 21px);
+    line-height: 1.4;
+  }
+
+  #about .ag-note.ag-preview {
+    bottom: 4%;
+    gap: 15px;
+  }
+
+}
+
+/* Diagnostic static mode. */
+
+#about.ag-static *,
+#about.ag-static *::before,
+#about.ag-static *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  #about *,
+  #about *::before,
+  #about *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+
+/* ==========================================
+   ABOUT LIGHT MOTION V4
+   One moving layer. Everything else static.
+   ========================================== */
+
+/* Preserve the complete artwork. */
+
+#about .ag-world {
+  transform: none;
+}
+
+#about .ag-range,
+#about .ag-path,
+#about .ag-axis,
+#about .ag-words,
+#about .ag-preview {
+  animation: none;
+}
+
+/* Stable typography */
+
+#about .ag-words,
+#about .ag-origin,
+#about .ag-preview {
+  opacity: 1;
+  transform: none;
+}
+
+/* Stable moon */
+
+#about .ag-axis {
+  transform: translate(-2%, -3%);
+}
+
+/* Static geometric connections */
+
+#about .ag-path {
+  opacity: .38;
+}
+
+/* Resting bird composition */
+
+#about .ag-flight {
+  animation: none;
+  transform: translate(56%, -3%);
+  opacity: 1;
+}
+
+/* ==========================================
+   SINGLE CONTINUOUS BIRD ANIMATION
+   ========================================== */
+
+@media
+  (min-width: 761px)
+  and (prefers-reduced-motion: no-preference) {
+
+  #about.ag-light-motion .ag-flight {
+    animation:
+      ag-light-flight
+      18s linear infinite;
+
+    animation-play-state: paused;
+  }
+
+  #about.ag-light-motion.ag-light-playing .ag-flight {
+    animation-play-state: running;
+    will-change: transform, opacity;
+  }
+
+}
+
+/*
+  The flock travels across the landscape.
+
+  The beginning and ending are invisible,
+  preventing noticeable animation resets.
+
+  Only transform and opacity are animated.
+*/
+
+@keyframes ag-light-flight {
+
+  0% {
+    transform: translate3d(-12%, 8%, 0);
+    opacity: 0;
+  }
+
+  10% {
+    transform: translate3d(-3%, 6%, 0);
+    opacity: 1;
+  }
+
+  40% {
+    transform: translate3d(24%, 0%, 0);
+    opacity: 1;
+  }
+
+  70% {
+    transform: translate3d(51%, -6%, 0);
+    opacity: 1;
+  }
+
+  88% {
+    transform: translate3d(67%, -9%, 0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate3d(78%, -12%, 0);
+    opacity: 0;
+  }
+
+}
+
+/* ==========================================
+   MOBILE: PRESERVE ARTWORK AND PERFORMANCE
+   ========================================== */
+
+@media (max-width: 760px) {
+
+  #about .ag-flight {
+    animation: none;
+    transform: translate(34%, -3%);
+    opacity: 1;
+    will-change: auto;
+  }
+
+}
+
+/* ==========================================
+   STATIC MODE
+   ========================================== */
+
+#about.ag-static .ag-flight {
+  animation: none !important;
+  transform: translate(56%, -3%);
+  opacity: 1;
+  will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #about .ag-flight {
+    animation: none !important;
+    will-change: auto;
+  }
+
+}
+
+
+
+/* INDEPENDENT MOON MOTION V6 */
+
+#about.ag-moon-enabled .ag-axis {
+  animation: ag-lunar-float 12s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+#about.ag-moon-enabled.ag-moon-playing .ag-axis {
+  animation-play-state: running;
+}
+
+@keyframes ag-lunar-float {
+
+  0%, 100% {
+    transform: translate3d(-2%, -3%, 0);
+  }
+
+  50% {
+    transform: translate3d(1%, -8%, 0);
+  }
+
+}
+
+/* Lightweight mobile fallback */
+
+@media (max-width: 760px) {
+  #about.ag-moon-enabled .ag-axis {
+    animation: none;
+    transform: translate(-2%, -3%);
+  }
+}
+
+/* Accessibility and performance testing */
+
+#about.ag-static .ag-axis {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #about.ag-moon-enabled .ag-axis {
+    animation: none !important;
+    transform: translate(-2%, -3%);
+  }
+}
+
+
+
+/* ADAPTIVE BIRD CONTRAST V1 */
+
+/* Keep blending contained within the About artwork. */
+
+#about .ag-world {
+  isolation: isolate;
+}
+
+/* Avoid blending an unnecessary full-screen wrapper. */
+
+#about .ag-flock {
+  display: contents;
+  mix-blend-mode: normal;
+}
+
+/* Automatically invert the background beneath the birds. */
+
+#about .ag-flight {
+  z-index: 3;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+#about .ag-flight svg {
+  fill: #ffffff;
+}
+
+/* Fallback for unsupported browsers. */
+
+@supports not (mix-blend-mode: difference) {
+  #about .ag-flight {
+    mix-blend-mode: normal;
+  }
+
+  #about .ag-flight svg {
+    fill: #ededeb;
+  }
+}
+
+
+
+/* REALISTIC BIRD FLIGHT V7 */
+
+/* Keep adaptive contrast contained
+   within the landscape. */
+
+#about.ag-real-birds .ag-world {
+  isolation: isolate;
+}
+
+#about.ag-real-birds .ag-flock {
+  display: contents;
+  mix-blend-mode: normal;
+}
+
+/* Use a smaller moving layer instead
+   of animating the entire viewport. */
+
+#about.ag-real-birds .ag-flock > .ag-flight {
+  position: absolute;
+
+  inset: 18% auto auto 0;
+
+  width: 32%;
+  height: 36%;
+
+  z-index: 3;
+  pointer-events: none;
+
+  mix-blend-mode: difference;
+
+  animation: none;
+  opacity: 1;
+
+  transform: translate3d(150%, -15%, 0);
+}
+
+/* Original monochromatic appearance. */
+
+#about.ag-real-birds .ag-real-bird {
+  position: absolute;
+  fill: white;
+  overflow: visible;
+  pointer-events: none;
+
+  --beat-duration: 2.4s;
+  --beat-delay: -.3s;
+}
+
+/* Different birds have different rhythms. */
+
+#about .ag-real-bird:nth-child(2) {
+  --beat-duration: 1.9s;
+  --beat-delay: -.8s;
+}
+
+#about .ag-real-bird:nth-child(3) {
+  --beat-duration: 2.8s;
+  --beat-delay: -1.4s;
+}
+
+#about .ag-real-bird:nth-child(4) {
+  --beat-duration: 2.1s;
+  --beat-delay: -.2s;
+}
+
+#about .ag-real-bird:nth-child(5) {
+  --beat-duration: 2.6s;
+  --beat-delay: -1.1s;
+}
+
+#about .ag-real-bird:nth-child(6) {
+  --beat-duration: 3.1s;
+  --beat-delay: -.6s;
+}
+
+#about .ag-real-bird:nth-child(7) {
+  --beat-duration: 2.2s;
+  --beat-delay: -1.5s;
+}
+
+#about .ag-real-bird:nth-child(8) {
+  --beat-duration: 2.9s;
+  --beat-delay: -.9s;
+}
+
+/* Both wings pivot around the body. */
+
+#about .ag-bird-left-wing,
+#about .ag-bird-right-wing {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+}
+
+/* Desktop motion system */
+
+@media (min-width: 761px)
+       and (prefers-reduced-motion: no-preference) {
+
+  #about.ag-real-birds .ag-flock > .ag-flight {
+    animation:
+      ag-natural-flock-flight
+      22s linear infinite;
+
+    animation-play-state: paused;
+  }
+
+  #about.ag-real-birds .ag-bird-left-wing {
+    animation:
+      ag-natural-left-wing
+      var(--beat-duration)
+      ease-in-out
+      var(--beat-delay)
+      infinite;
+
+    animation-play-state: paused;
+  }
+
+  #about.ag-real-birds .ag-bird-right-wing {
+    animation:
+      ag-natural-right-wing
+      var(--beat-duration)
+      ease-in-out
+      var(--beat-delay)
+      infinite;
+
+    animation-play-state: paused;
+  }
+
+  #about.ag-real-birds.ag-birds-playing
+  .ag-flock > .ag-flight,
+
+  #about.ag-real-birds.ag-birds-playing
+  .ag-bird-left-wing,
+
+  #about.ag-real-birds.ag-birds-playing
+  .ag-bird-right-wing {
+    animation-play-state: running;
+  }
+
+}
+
+/* ==========================================
+   FLOCK TRAJECTORY
+   Natural diagonal flight across the moon.
+   Both loop endpoints are outside the scene.
+   ========================================== */
+
+@keyframes ag-natural-flock-flight {
+
+  0% {
+    transform: translate3d(-115%, 8%, 0);
+  }
+
+  25% {
+    transform: translate3d(-5%, 2%, 0);
+  }
+
+  50% {
+    transform: translate3d(105%, -10%, 0);
+  }
+
+  75% {
+    transform: translate3d(215%, -24%, 0);
+  }
+
+  100% {
+    transform: translate3d(325%, -40%, 0);
+  }
+
+}
+
+/* ==========================================
+   LEFT WING
+   Two wingbeats followed by a glide.
+   ========================================== */
+
+@keyframes ag-natural-left-wing {
+
+  0%, 100% {
+    transform: rotate(0deg) scaleY(1);
+  }
+
+  9% {
+    transform: rotate(27deg) scaleY(.86);
+  }
+
+  19% {
+    transform: rotate(-24deg) scaleY(.85);
+  }
+
+  29% {
+    transform: rotate(23deg) scaleY(.9);
+  }
+
+  39% {
+    transform: rotate(-20deg) scaleY(.88);
+  }
+
+  49% {
+    transform: rotate(4deg) scaleY(1);
+  }
+
+  65%, 85% {
+    transform: rotate(0deg) scaleY(1);
+  }
+
+}
+
+/* ==========================================
+   RIGHT WING
+   Mirrored movement for realistic flight.
+   ========================================== */
+
+@keyframes ag-natural-right-wing {
+
+  0%, 100% {
+    transform: rotate(0deg) scaleY(1);
+  }
+
+  9% {
+    transform: rotate(-27deg) scaleY(.86);
+  }
+
+  19% {
+    transform: rotate(24deg) scaleY(.85);
+  }
+
+  29% {
+    transform: rotate(-23deg) scaleY(.9);
+  }
+
+  39% {
+    transform: rotate(20deg) scaleY(.88);
+  }
+
+  49% {
+    transform: rotate(-4deg) scaleY(1);
+  }
+
+  65%, 85% {
+    transform: rotate(0deg) scaleY(1);
+  }
+
+}
+
+/* ==========================================
+   MOBILE PERFORMANCE
+   Preserve the birds without wing animation.
+   ========================================== */
+
+@media (max-width: 760px) {
+
+  #about.ag-real-birds .ag-flock > .ag-flight {
+    animation: none;
+    transform: translate3d(115%, -10%, 0);
+  }
+
+  #about .ag-bird-left-wing,
+  #about .ag-bird-right-wing {
+    animation: none;
+  }
+
+}
+
+/* Accessibility and static diagnostic mode. */
+
+#about.ag-static .ag-flock > .ag-flight,
+#about.ag-static .ag-bird-left-wing,
+#about.ag-static .ag-bird-right-wing {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  #about.ag-real-birds .ag-flock > .ag-flight,
+  #about .ag-bird-left-wing,
+  #about .ag-bird-right-wing {
+    animation: none !important;
+  }
+
+}
+
+/* Browser compatibility */
+
+@supports not (mix-blend-mode: difference) {
+
+  #about.ag-real-birds .ag-flock > .ag-flight {
+    mix-blend-mode: normal;
+  }
+
+}
+
+
+
+/* NATURAL BIRD SILHOUETTES V9 */
+
+#about.ag-real-birds .ag-flock {
+    display: contents;
+}
+
+#about.ag-real-birds .ag-flock > .ag-flight {
+    display: block;
+    mix-blend-mode: difference;
+}
+
+#about .ag-bird-v9 {
+    fill: white;
+    overflow: visible;
+    pointer-events: none;
+
+    --flight-beat: 2.6s;
+    --flight-delay: -.4s;
+}
+
+#about .ag-bird-v9:nth-child(2n) {
+    --flight-beat: 3.1s;
+    --flight-delay: -1.2s;
+}
+
+#about .ag-bird-v9:nth-child(3n) {
+    --flight-beat: 2.2s;
+    --flight-delay: -.7s;
+}
+
+#about .ag-bird-v9:nth-child(5n) {
+    --flight-beat: 2.9s;
+    --flight-delay: -1.8s;
+}
+
+/* Animate the entire silhouette.
+   No separate rotating wings. */
+
+@supports (d: path("M0 0")) {
+
+    @media (min-width: 761px)
+           and (prefers-reduced-motion: no-preference) {
+
+        #about .ag-bird-silhouette {
+            animation:
+                ag-bird-natural-v9
+                var(--flight-beat)
+                ease-in-out
+                var(--flight-delay)
+                infinite;
+
+            animation-play-state: paused;
+        }
+
+        #about.ag-birds-playing .ag-bird-silhouette {
+            animation-play-state: running;
+        }
+    }
+}
+
+@keyframes ag-bird-natural-v9 {
+
+    0%, 100% {
+        d: path("M0 -2 C-8 -9 -18 -12 -30 -10 C-19 -8 -11 -3 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C11 -3 19 -8 30 -10 C18 -12 8 -9 0 -2 Z");
+    }
+
+    12% {
+        d: path("M0 -2 C-7 -11 -15 -20 -24 -21 C-17 -14 -10 -5 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C10 -5 17 -14 24 -21 C15 -20 7 -11 0 -2 Z");
+    }
+
+    24% {
+        d: path("M0 -2 C-9 -3 -20 5 -27 17 C-17 10 -10 5 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C10 5 17 10 27 17 C20 5 9 -3 0 -2 Z");
+    }
+
+    36% {
+        d: path("M0 -2 C-7 -11 -15 -20 -24 -21 C-17 -14 -10 -5 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C10 -5 17 -14 24 -21 C15 -20 7 -11 0 -2 Z");
+    }
+
+    48% {
+        d: path("M0 -2 C-9 -3 -20 5 -27 17 C-17 10 -10 5 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C10 5 17 10 27 17 C20 5 9 -3 0 -2 Z");
+    }
+
+    60%, 90% {
+        d: path("M0 -2 C-8 -9 -18 -12 -30 -10 C-19 -8 -11 -3 -5 2 Q-2 4 -1 3 L0 6 L1 3 Q2 4 5 2 C11 -3 19 -8 30 -10 C18 -12 8 -9 0 -2 Z");
+    }
+}
+
+/* Static fallback */
+
+#about.ag-static .ag-bird-silhouette {
+    animation: none !important;
+}
+
+@media (max-width: 760px),
+       (prefers-reduced-motion: reduce) {
+
+    #about .ag-bird-silhouette {
+        animation: none !important;
+    }
+}
+
+
+
+/* ==========================================
+   ORGANIC FLOCK MOTION V10
+   Independent trajectories, shared direction.
+   ========================================== */
+
+/* The flock container no longer moves.
+   Each bird follows its own trajectory. */
+
+#about.ag-real-birds .ag-flock > .ag-flight {
+    display: block !important;
+    animation: none !important;
+    transform: none !important;
+    mix-blend-mode: normal;
+    z-index: auto;
+    will-change: auto;
+}
+
+#about.ag-real-birds .ag-flock {
+    display: contents !important;
+}
+
+/* Individual bird configuration */
+
+#about.ag-real-birds .ag-flight > svg {
+    z-index: 3;
+    fill: white;
+    mix-blend-mode: difference;
+    pointer-events: none;
+
+    --flight-delay: -9s;
+    --curve-a: -3vh;
+    --curve-b: -8vh;
+    --curve-c: -5vh;
+    --curve-d: -12vh;
+    --drift-x: 0vw;
+
+    translate: 48vw 0;
+}
+
+/* Bird 1 */
+
+#about .ag-flight > svg:nth-child(1) {
+    --flight-delay: -9.2s;
+    --curve-a: -2vh;
+    --curve-b: -5vh;
+    --curve-c: -9vh;
+    --curve-d: -13vh;
+    --drift-x: -2vw;
+}
+
+/* Bird 2 */
+
+#about .ag-flight > svg:nth-child(2) {
+    --flight-delay: -10.1s;
+    --curve-a: -6vh;
+    --curve-b: -12vh;
+    --curve-c: -7vh;
+    --curve-d: -15vh;
+    --drift-x: 2vw;
+}
+
+/* Bird 3 */
+
+#about .ag-flight > svg:nth-child(3) {
+    --flight-delay: -8.8s;
+    --curve-a: 2vh;
+    --curve-b: -4vh;
+    --curve-c: -11vh;
+    --curve-d: -7vh;
+    --drift-x: -3vw;
+}
+
+/* Bird 4 */
+
+#about .ag-flight > svg:nth-child(4) {
+    --flight-delay: -9.7s;
+    --curve-a: -8vh;
+    --curve-b: -5vh;
+    --curve-c: -13vh;
+    --curve-d: -17vh;
+    --drift-x: 1vw;
+}
+
+/* Bird 5 */
+
+#about .ag-flight > svg:nth-child(5) {
+    --flight-delay: -10.8s;
+    --curve-a: -4vh;
+    --curve-b: -10vh;
+    --curve-c: -6vh;
+    --curve-d: -12vh;
+    --drift-x: 3vw;
+}
+
+/* Bird 6 */
+
+#about .ag-flight > svg:nth-child(6) {
+    --flight-delay: -8.5s;
+    --curve-a: 1vh;
+    --curve-b: -3vh;
+    --curve-c: -8vh;
+    --curve-d: -10vh;
+    --drift-x: -1vw;
+}
+
+/* Bird 7 */
+
+#about .ag-flight > svg:nth-child(7) {
+    --flight-delay: -9.4s;
+    --curve-a: -7vh;
+    --curve-b: -13vh;
+    --curve-c: -10vh;
+    --curve-d: -18vh;
+    --drift-x: 2vw;
+}
+
+/* Bird 8 */
+
+#about .ag-flight > svg:nth-child(8) {
+    --flight-delay: -10.3s;
+    --curve-a: -3vh;
+    --curve-b: -7vh;
+    --curve-c: -4vh;
+    --curve-d: -11vh;
+    --drift-x: -2vw;
+}
+
+/* ==========================================
+   Independent flight animation
+   ========================================== */
+
+@media (min-width: 761px)
+       and (prefers-reduced-motion: no-preference) {
+
+    #about.ag-real-birds .ag-flight > svg {
+        animation:
+            ag-organic-flight-v10
+            26s
+            linear
+            var(--flight-delay)
+            infinite;
+
+        animation-play-state: paused;
+    }
+
+    #about.ag-real-birds.ag-birds-playing
+    .ag-flight > svg {
+        animation-play-state: running;
+    }
+}
+
+/*
+   Each bird uses different vertical curves
+   and horizontal offsets.
+
+   The shared duration keeps the flock together
+   without forcing identical flight paths.
+*/
+
+@keyframes ag-organic-flight-v10 {
+
+    0% {
+        translate: -36vw 4vh;
+        animation-timing-function: ease-in-out;
+    }
+
+    25% {
+        translate:
+            calc(0vw + var(--drift-x))
+            var(--curve-a);
+        animation-timing-function: ease-in-out;
+    }
+
+    50% {
+        translate:
+            calc(34vw + var(--drift-x))
+            var(--curve-b);
+        animation-timing-function: ease-in-out;
+    }
+
+    75% {
+        translate:
+            calc(69vw - var(--drift-x))
+            var(--curve-c);
+        animation-timing-function: ease-in-out;
+    }
+
+    100% {
+        translate: 106vw var(--curve-d);
+    }
+
+}
+
+/* Lightweight mobile fallback */
+
+@media (max-width: 760px) {
+
+    #about.ag-real-birds .ag-flight > svg {
+        animation: none !important;
+        translate: 37vw 0;
+    }
+}
+
+/* Accessibility and diagnostic mode */
+
+#about.ag-static .ag-flight > svg {
+    animation: none !important;
+    translate: 48vw 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about.ag-real-birds .ag-flight > svg {
+        animation: none !important;
+    }
+}
+
+
+
+/* FLUID ORGANIC BIRDS V12 */
+
+#about.ag-fluid-flight .ag-flock {
+    display: contents !important;
+    mix-blend-mode: normal !important;
+}
+
+#about.ag-fluid-flight .ag-flock > .ag-flight {
+    display: block !important;
+
+    position: absolute;
+    inset: 18% auto auto 0;
+
+    width: 32%;
+    height: 36%;
+
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+
+    mix-blend-mode: normal !important;
+    z-index: auto;
+    will-change: auto !important;
+
+    pointer-events: none;
+}
+
+/* Every bird has an independent trajectory. */
+
+#about.ag-fluid-flight .ag-flight > svg {
+    fill: white;
+    mix-blend-mode: difference;
+    z-index: 3;
+
+    --phase: -9s;
+    --altitude-a: -3vh;
+    --altitude-b: -7vh;
+    --altitude-c: -2vh;
+    --altitude-d: -9vh;
+
+    translate: 48vw 0;
+}
+
+/* Individual flight trajectories */
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(1) {
+    --phase: -9s;
+    --altitude-a: -3vh;
+    --altitude-b: -8vh;
+    --altitude-c: -5vh;
+    --altitude-d: -12vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(2) {
+    --phase: -10.2s;
+    --altitude-a: -8vh;
+    --altitude-b: -4vh;
+    --altitude-c: -13vh;
+    --altitude-d: -7vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(3) {
+    --phase: -8.4s;
+    --altitude-a: 2vh;
+    --altitude-b: -3vh;
+    --altitude-c: 1vh;
+    --altitude-d: -8vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(4) {
+    --phase: -9.7s;
+    --altitude-a: -11vh;
+    --altitude-b: -7vh;
+    --altitude-c: -16vh;
+    --altitude-d: -10vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(5) {
+    --phase: -11.1s;
+    --altitude-a: -5vh;
+    --altitude-b: -12vh;
+    --altitude-c: -8vh;
+    --altitude-d: -15vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(6) {
+    --phase: -8.8s;
+    --altitude-a: 4vh;
+    --altitude-b: -2vh;
+    --altitude-c: -6vh;
+    --altitude-d: -3vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(7) {
+    --phase: -10.4s;
+    --altitude-a: -13vh;
+    --altitude-b: -9vh;
+    --altitude-c: -17vh;
+    --altitude-d: -12vh;
+}
+
+#about.ag-fluid-flight .ag-flight > svg:nth-child(8) {
+    --phase: -9.4s;
+    --altitude-a: -2vh;
+    --altitude-b: -6vh;
+    --altitude-c: 0vh;
+    --altitude-d: -8vh;
+}
+
+/* No ease-in-out.
+   No movement interruption between keyframes. */
+
+@media (min-width: 761px)
+       and (prefers-reduced-motion: no-preference) {
+
+    #about.ag-fluid-flight .ag-flight > svg {
+        animation:
+            ag-fluid-bird-v12
+            24s
+            linear
+            var(--phase)
+            infinite !important;
+
+        animation-play-state: paused !important;
+    }
+
+    #about.ag-fluid-flight.ag-fluid-flight-playing
+    .ag-flight > svg {
+        animation-play-state: running !important;
+    }
+}
+
+/* Constant horizontal velocity throughout.
+   Each bird follows its own vertical path. */
+
+@keyframes ag-fluid-bird-v12 {
+
+    0% {
+        translate: -40vw 3vh;
+    }
+
+    25% {
+        translate: -2.5vw var(--altitude-a);
+    }
+
+    50% {
+        translate: 35vw var(--altitude-b);
+    }
+
+    75% {
+        translate: 72.5vw var(--altitude-c);
+    }
+
+    100% {
+        translate: 110vw var(--altitude-d);
+    }
+}
+
+/* Static diagnostic mode and mobile fallback */
+
+#about.ag-fluid-flight.ag-static .ag-flight > svg {
+    animation: none !important;
+    translate: 48vw 0;
+}
+
+@media (max-width: 760px),
+       (prefers-reduced-motion: reduce) {
+
+    #about.ag-fluid-flight .ag-flight > svg {
+        animation: none !important;
+        translate: 38vw 0;
+    }
+}
+
+
+
+/* CINEMATIC NIGHT SKY V1 */
+
+/* One static star texture.
+   No animated particles or individual DOM stars. */
+
+#about .ag-world::before {
+    content: "";
+
+    position: absolute;
+    inset: 0 0 auto 0;
+
+    height: 68%;
+
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201600%20600%22%20fill%3D%22%23ffffff%22%3E%3Ccircle%20cx%3D%221023.1%22%20cy%3D%2215.0%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%221178.4%22%20cy%3D%22406.0%22%20r%3D%220.9%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%22675.1%22%20cy%3D%2217.9%22%20r%3D%220.4%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%2242.5%22%20cy%3D%22119.3%22%20r%3D%220.65%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%22352.7%22%20cy%3D%22353.6%22%20r%3D%220.9%22%20opacity%3D%220.15%22%2F%3E%3Ccircle%20cx%3D%221289.3%22%20cy%3D%22418.9%22%20r%3D%220.4%22%20opacity%3D%220.23%22%2F%3E%3Ccircle%20cx%3D%221531.5%22%20cy%3D%22202.0%22%20r%3D%220.4%22%20opacity%3D%220.20%22%2F%3E%3Ccircle%20cx%3D%221356.0%22%20cy%3D%22362.2%22%20r%3D%220.9%22%20opacity%3D%220.51%22%2F%3E%3Ccircle%20cx%3D%22858.0%22%20cy%3D%22583.9%22%20r%3D%220.65%22%20opacity%3D%220.43%22%2F%3E%3Ccircle%20cx%3D%221327.0%22%20cy%3D%22371.1%22%20r%3D%220.9%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%221127.3%22%20cy%3D%2227.5%22%20r%3D%220.4%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22127.7%22%20cy%3D%22139.7%22%20r%3D%220.4%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%221017.1%22%20cy%3D%22218.9%22%20r%3D%220.65%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22427.2%22%20cy%3D%22562.0%22%20r%3D%220.65%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%22273.8%22%20cy%3D%22437.5%22%20r%3D%220.4%22%20opacity%3D%220.34%22%2F%3E%3Ccircle%20cx%3D%221583.2%22%20cy%3D%22384.0%22%20r%3D%220.65%22%20opacity%3D%220.49%22%2F%3E%3Ccircle%20cx%3D%221348.6%22%20cy%3D%22465.6%22%20r%3D%220.4%22%20opacity%3D%220.17%22%2F%3E%3Ccircle%20cx%3D%22504.7%22%20cy%3D%22160.6%22%20r%3D%220.4%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%221402.2%22%20cy%3D%22188.8%22%20r%3D%220.65%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%221463.3%22%20cy%3D%22275.3%22%20r%3D%220.4%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22898.2%22%20cy%3D%22157.6%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%22639.0%22%20cy%3D%22131.6%22%20r%3D%221.6%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%22145.5%22%20cy%3D%2228.3%22%20r%3D%220.4%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%221267.3%22%20cy%3D%22253.3%22%20r%3D%220.4%22%20opacity%3D%220.34%22%2F%3E%3Ccircle%20cx%3D%221593.8%22%20cy%3D%22317.5%22%20r%3D%221.2%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%2218.4%22%20cy%3D%22432.4%22%20r%3D%220.65%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%22426.9%22%20cy%3D%22384.6%22%20r%3D%220.4%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22726.0%22%20cy%3D%22572.3%22%20r%3D%220.9%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22800.9%22%20cy%3D%22107.2%22%20r%3D%221.2%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%22477.5%22%20cy%3D%22383.4%22%20r%3D%220.65%22%20opacity%3D%220.23%22%2F%3E%3Ccircle%20cx%3D%221220.0%22%20cy%3D%22323.6%22%20r%3D%220.9%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%220.9%22%20cy%3D%22194.5%22%20r%3D%220.4%22%20opacity%3D%220.61%22%2F%3E%3Ccircle%20cx%3D%221406.0%22%20cy%3D%22499.0%22%20r%3D%220.4%22%20opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%221404.8%22%20cy%3D%22568.2%22%20r%3D%220.4%22%20opacity%3D%220.39%22%2F%3E%3Ccircle%20cx%3D%22110.7%22%20cy%3D%22456.4%22%20r%3D%220.9%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%22760.5%22%20cy%3D%22329.9%22%20r%3D%220.4%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%22677.0%22%20cy%3D%22127.1%22%20r%3D%220.65%22%20opacity%3D%220.51%22%2F%3E%3Ccircle%20cx%3D%22321.8%22%20cy%3D%22187.0%22%20r%3D%221.6%22%20opacity%3D%220.47%22%2F%3E%3Ccircle%20cx%3D%22701.0%22%20cy%3D%22310.5%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22540.9%22%20cy%3D%22353.0%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22113.6%22%20cy%3D%22378.7%22%20r%3D%220.4%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%221375.4%22%20cy%3D%2242.5%22%20r%3D%220.4%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22342.8%22%20cy%3D%2279.4%22%20r%3D%221.2%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%22756.3%22%20cy%3D%22470.8%22%20r%3D%220.9%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22155.1%22%20cy%3D%22258.6%22%20r%3D%220.65%22%20opacity%3D%220.38%22%2F%3E%3Ccircle%20cx%3D%221166.5%22%20cy%3D%22404.0%22%20r%3D%221.6%22%20opacity%3D%220.20%22%2F%3E%3Ccircle%20cx%3D%22644.2%22%20cy%3D%22203.6%22%20r%3D%220.9%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22304.3%22%20cy%3D%22269.2%22%20r%3D%220.65%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22399.7%22%20cy%3D%22554.0%22%20r%3D%220.65%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%22880.5%22%20cy%3D%2230.4%22%20r%3D%221.6%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%221550.4%22%20cy%3D%22555.8%22%20r%3D%220.9%22%20opacity%3D%220.23%22%2F%3E%3Ccircle%20cx%3D%22777.0%22%20cy%3D%22128.2%22%20r%3D%220.65%22%20opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%22606.4%22%20cy%3D%22591.2%22%20r%3D%220.4%22%20opacity%3D%220.54%22%2F%3E%3Ccircle%20cx%3D%22728.0%22%20cy%3D%22253.8%22%20r%3D%221.2%22%20opacity%3D%220.65%22%2F%3E%3Ccircle%20cx%3D%22889.2%22%20cy%3D%22431.0%22%20r%3D%220.4%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%221549.9%22%20cy%3D%22347.5%22%20r%3D%220.65%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%2291.5%22%20cy%3D%22350.5%22%20r%3D%220.65%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%22251.9%22%20cy%3D%22576.5%22%20r%3D%220.4%22%20opacity%3D%220.24%22%2F%3E%3Ccircle%20cx%3D%22952.1%22%20cy%3D%22405.1%22%20r%3D%220.4%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%221424.5%22%20cy%3D%22147.7%22%20r%3D%220.65%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%22670.8%22%20cy%3D%22350.2%22%20r%3D%220.65%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%22326.8%22%20cy%3D%22429.7%22%20r%3D%220.4%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%221074.7%22%20cy%3D%22180.0%22%20r%3D%220.4%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%22116.1%22%20cy%3D%22275.0%22%20r%3D%221.6%22%20opacity%3D%220.65%22%2F%3E%3Ccircle%20cx%3D%22117.2%22%20cy%3D%22127.9%22%20r%3D%220.4%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%221409.4%22%20cy%3D%22527.6%22%20r%3D%220.65%22%20opacity%3D%220.23%22%2F%3E%3Ccircle%20cx%3D%221334.0%22%20cy%3D%22422.1%22%20r%3D%220.65%22%20opacity%3D%220.64%22%2F%3E%3Ccircle%20cx%3D%221046.4%22%20cy%3D%224.7%22%20r%3D%220.9%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%221061.4%22%20cy%3D%22563.4%22%20r%3D%220.4%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%22171.3%22%20cy%3D%22331.9%22%20r%3D%220.4%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%221148.2%22%20cy%3D%22122.2%22%20r%3D%220.65%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22781.7%22%20cy%3D%22543.2%22%20r%3D%220.9%22%20opacity%3D%220.20%22%2F%3E%3Ccircle%20cx%3D%22677.7%22%20cy%3D%22166.0%22%20r%3D%220.4%22%20opacity%3D%220.54%22%2F%3E%3Ccircle%20cx%3D%221019.4%22%20cy%3D%22157.2%22%20r%3D%220.9%22%20opacity%3D%220.43%22%2F%3E%3Ccircle%20cx%3D%22684.3%22%20cy%3D%225.8%22%20r%3D%220.4%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%221446.3%22%20cy%3D%22327.4%22%20r%3D%220.9%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%22237.0%22%20cy%3D%2276.5%22%20r%3D%220.4%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%221273.8%22%20cy%3D%22516.4%22%20r%3D%220.9%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22399.2%22%20cy%3D%2261.7%22%20r%3D%220.9%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%22650.2%22%20cy%3D%22372.4%22%20r%3D%220.4%22%20opacity%3D%220.61%22%2F%3E%3Ccircle%20cx%3D%221383.4%22%20cy%3D%22585.7%22%20r%3D%220.9%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%2239.7%22%20cy%3D%22441.9%22%20r%3D%220.4%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%221283.6%22%20cy%3D%22518.4%22%20r%3D%220.9%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%221259.8%22%20cy%3D%2264.9%22%20r%3D%220.9%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%22355.9%22%20cy%3D%22490.0%22%20r%3D%220.65%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%221272.6%22%20cy%3D%22136.6%22%20r%3D%220.4%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22525.2%22%20cy%3D%22518.6%22%20r%3D%221.2%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%221026.4%22%20cy%3D%22239.8%22%20r%3D%221.6%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%221502.8%22%20cy%3D%2269.2%22%20r%3D%221.2%22%20opacity%3D%220.24%22%2F%3E%3Ccircle%20cx%3D%221540.1%22%20cy%3D%22159.3%22%20r%3D%220.4%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%221165.7%22%20cy%3D%22188.2%22%20r%3D%220.65%22%20opacity%3D%220.41%22%2F%3E%3Ccircle%20cx%3D%22616.3%22%20cy%3D%22346.0%22%20r%3D%220.4%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%222.7%22%20cy%3D%22555.3%22%20r%3D%220.65%22%20opacity%3D%220.51%22%2F%3E%3Ccircle%20cx%3D%221187.1%22%20cy%3D%22402.4%22%20r%3D%220.65%22%20opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%221062.8%22%20cy%3D%22198.1%22%20r%3D%220.4%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%221151.6%22%20cy%3D%22180.2%22%20r%3D%220.4%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%22643.8%22%20cy%3D%22177.4%22%20r%3D%220.4%22%20opacity%3D%220.36%22%2F%3E%3Ccircle%20cx%3D%221504.6%22%20cy%3D%22406.4%22%20r%3D%221.2%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%22481.5%22%20cy%3D%22328.8%22%20r%3D%220.4%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22687.8%22%20cy%3D%22348.0%22%20r%3D%220.65%22%20opacity%3D%220.38%22%2F%3E%3Ccircle%20cx%3D%22707.5%22%20cy%3D%22128.2%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%221273.6%22%20cy%3D%22101.8%22%20r%3D%220.4%22%20opacity%3D%220.41%22%2F%3E%3Ccircle%20cx%3D%221012.7%22%20cy%3D%22201.1%22%20r%3D%220.9%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%221076.5%22%20cy%3D%22134.8%22%20r%3D%220.4%22%20opacity%3D%220.16%22%2F%3E%3Ccircle%20cx%3D%22391.7%22%20cy%3D%22285.1%22%20r%3D%220.9%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%22663.1%22%20cy%3D%22377.9%22%20r%3D%220.4%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22791.0%22%20cy%3D%22146.4%22%20r%3D%220.65%22%20opacity%3D%220.15%22%2F%3E%3Ccircle%20cx%3D%221201.5%22%20cy%3D%22462.0%22%20r%3D%220.4%22%20opacity%3D%220.36%22%2F%3E%3Ccircle%20cx%3D%22281.4%22%20cy%3D%22574.8%22%20r%3D%220.65%22%20opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%22398.7%22%20cy%3D%22509.0%22%20r%3D%220.65%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%221068.1%22%20cy%3D%22592.7%22%20r%3D%220.65%22%20opacity%3D%220.63%22%2F%3E%3Ccircle%20cx%3D%221426.3%22%20cy%3D%22367.6%22%20r%3D%220.9%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%221328.9%22%20cy%3D%22328.7%22%20r%3D%220.9%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22759.5%22%20cy%3D%22155.5%22%20r%3D%220.4%22%20opacity%3D%220.47%22%2F%3E%3Ccircle%20cx%3D%221225.3%22%20cy%3D%22312.8%22%20r%3D%220.65%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22124.0%22%20cy%3D%22171.4%22%20r%3D%220.4%22%20opacity%3D%220.31%22%2F%3E%3Ccircle%20cx%3D%22864.2%22%20cy%3D%2283.0%22%20r%3D%220.4%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%221130.3%22%20cy%3D%2238.5%22%20r%3D%220.65%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%22665.2%22%20cy%3D%22124.1%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%22934.5%22%20cy%3D%22417.3%22%20r%3D%220.9%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%22608.6%22%20cy%3D%223.5%22%20r%3D%220.65%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%221365.5%22%20cy%3D%22572.1%22%20r%3D%220.65%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22873.8%22%20cy%3D%22362.0%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22697.3%22%20cy%3D%2217.4%22%20r%3D%220.4%22%20opacity%3D%220.49%22%2F%3E%3Ccircle%20cx%3D%22646.9%22%20cy%3D%2299.0%22%20r%3D%220.65%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%22995.6%22%20cy%3D%2216.2%22%20r%3D%220.65%22%20opacity%3D%220.43%22%2F%3E%3Ccircle%20cx%3D%2243.4%22%20cy%3D%22385.6%22%20r%3D%220.4%22%20opacity%3D%220.38%22%2F%3E%3Ccircle%20cx%3D%2280.5%22%20cy%3D%22227.5%22%20r%3D%220.4%22%20opacity%3D%220.31%22%2F%3E%3Ccircle%20cx%3D%221218.0%22%20cy%3D%22227.5%22%20r%3D%220.9%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%22403.6%22%20cy%3D%2249.1%22%20r%3D%220.4%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%221599.9%22%20cy%3D%22210.0%22%20r%3D%220.65%22%20opacity%3D%220.54%22%2F%3E%3Ccircle%20cx%3D%221042.8%22%20cy%3D%22452.5%22%20r%3D%221.2%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%2232.6%22%20cy%3D%2291.4%22%20r%3D%220.4%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22902.4%22%20cy%3D%22130.8%22%20r%3D%220.65%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%22268.5%22%20cy%3D%22364.3%22%20r%3D%220.9%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%221310.9%22%20cy%3D%22578.8%22%20r%3D%220.4%22%20opacity%3D%220.16%22%2F%3E%3Ccircle%20cx%3D%22499.1%22%20cy%3D%22406.4%22%20r%3D%221.2%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%221144.0%22%20cy%3D%2245.6%22%20r%3D%220.65%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%22163.0%22%20cy%3D%22463.5%22%20r%3D%220.9%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%22193.7%22%20cy%3D%22590.3%22%20r%3D%220.9%22%20opacity%3D%220.32%22%2F%3E%3Ccircle%20cx%3D%22685.4%22%20cy%3D%22222.3%22%20r%3D%220.65%22%20opacity%3D%220.32%22%2F%3E%3Ccircle%20cx%3D%221359.3%22%20cy%3D%22493.4%22%20r%3D%220.4%22%20opacity%3D%220.63%22%2F%3E%3Ccircle%20cx%3D%221016.9%22%20cy%3D%22497.2%22%20r%3D%220.9%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%221174.1%22%20cy%3D%22579.3%22%20r%3D%220.4%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22861.1%22%20cy%3D%22290.1%22%20r%3D%220.65%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22429.4%22%20cy%3D%22511.0%22%20r%3D%220.9%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%221410.6%22%20cy%3D%22146.3%22%20r%3D%220.65%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%22606.4%22%20cy%3D%2217.2%22%20r%3D%220.9%22%20opacity%3D%220.24%22%2F%3E%3Ccircle%20cx%3D%22339.4%22%20cy%3D%22478.7%22%20r%3D%220.4%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%221121.9%22%20cy%3D%22165.8%22%20r%3D%220.4%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%22137.0%22%20cy%3D%22432.0%22%20r%3D%220.65%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%221105.0%22%20cy%3D%22387.5%22%20r%3D%220.65%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22148.9%22%20cy%3D%22133.0%22%20r%3D%220.65%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%22930.5%22%20cy%3D%22284.0%22%20r%3D%220.65%22%20opacity%3D%220.36%22%2F%3E%3Ccircle%20cx%3D%221193.5%22%20cy%3D%22198.5%22%20r%3D%220.9%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22402.2%22%20cy%3D%2272.4%22%20r%3D%220.4%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%22857.4%22%20cy%3D%22457.3%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22774.7%22%20cy%3D%22434.8%22%20r%3D%221.2%22%20opacity%3D%220.41%22%2F%3E%3Ccircle%20cx%3D%22452.8%22%20cy%3D%2260.3%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22287.1%22%20cy%3D%228.5%22%20r%3D%220.65%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%221558.9%22%20cy%3D%22332.0%22%20r%3D%220.65%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%221389.5%22%20cy%3D%22294.5%22%20r%3D%220.9%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%22751.0%22%20cy%3D%22264.3%22%20r%3D%220.4%22%20opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%221505.7%22%20cy%3D%22286.6%22%20r%3D%220.9%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%22118.5%22%20cy%3D%22377.7%22%20r%3D%220.4%22%20opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22900.5%22%20cy%3D%22182.3%22%20r%3D%221.6%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%221223.1%22%20cy%3D%22363.8%22%20r%3D%220.9%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22836.1%22%20cy%3D%22270.3%22%20r%3D%220.65%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%221584.1%22%20cy%3D%22183.2%22%20r%3D%220.65%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%221184.1%22%20cy%3D%22568.6%22%20r%3D%220.4%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%221056.7%22%20cy%3D%2294.2%22%20r%3D%220.4%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%224.3%22%20cy%3D%22270.3%22%20r%3D%220.65%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%22370.4%22%20cy%3D%22424.2%22%20r%3D%220.9%22%20opacity%3D%220.38%22%2F%3E%3Ccircle%20cx%3D%221099.8%22%20cy%3D%22554.3%22%20r%3D%220.9%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%221057.9%22%20cy%3D%22560.2%22%20r%3D%220.65%22%20opacity%3D%220.42%22%2F%3E%3Ccircle%20cx%3D%221036.2%22%20cy%3D%22545.0%22%20r%3D%220.9%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%22265.5%22%20cy%3D%22184.6%22%20r%3D%220.9%22%20opacity%3D%220.43%22%2F%3E%3Ccircle%20cx%3D%22461.8%22%20cy%3D%2274.6%22%20r%3D%220.65%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%221508.3%22%20cy%3D%22300.3%22%20r%3D%220.65%22%20opacity%3D%220.19%22%2F%3E%3Ccircle%20cx%3D%2263.8%22%20cy%3D%22259.2%22%20r%3D%220.4%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22146.1%22%20cy%3D%22577.1%22%20r%3D%220.9%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%221521.3%22%20cy%3D%22599.7%22%20r%3D%220.65%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%2264.4%22%20cy%3D%22453.8%22%20r%3D%220.65%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%221465.7%22%20cy%3D%22108.9%22%20r%3D%220.65%22%20opacity%3D%220.47%22%2F%3E%3Ccircle%20cx%3D%22786.8%22%20cy%3D%2254.7%22%20r%3D%220.4%22%20opacity%3D%220.32%22%2F%3E%3Ccircle%20cx%3D%221072.2%22%20cy%3D%22514.6%22%20r%3D%220.4%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22461.1%22%20cy%3D%22567.1%22%20r%3D%220.9%22%20opacity%3D%220.43%22%2F%3E%3Ccircle%20cx%3D%22727.7%22%20cy%3D%22188.7%22%20r%3D%220.4%22%20opacity%3D%220.64%22%2F%3E%3Ccircle%20cx%3D%22646.7%22%20cy%3D%22308.8%22%20r%3D%221.6%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22868.1%22%20cy%3D%22247.9%22%20r%3D%220.4%22%20opacity%3D%220.33%22%2F%3E%3Ccircle%20cx%3D%221210.3%22%20cy%3D%22375.2%22%20r%3D%220.9%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22878.8%22%20cy%3D%22556.6%22%20r%3D%220.65%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22194.3%22%20cy%3D%22583.9%22%20r%3D%220.65%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22253.4%22%20cy%3D%22330.5%22%20r%3D%220.65%22%20opacity%3D%220.20%22%2F%3E%3Ccircle%20cx%3D%221587.6%22%20cy%3D%22547.8%22%20r%3D%220.65%22%20opacity%3D%220.21%22%2F%3E%3Ccircle%20cx%3D%221331.4%22%20cy%3D%22299.0%22%20r%3D%220.9%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%22437.5%22%20cy%3D%22500.8%22%20r%3D%221.6%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22882.0%22%20cy%3D%22230.2%22%20r%3D%221.2%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%221406.9%22%20cy%3D%22518.4%22%20r%3D%220.4%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22663.9%22%20cy%3D%22560.5%22%20r%3D%220.65%22%20opacity%3D%220.56%22%2F%3E%3Ccircle%20cx%3D%22452.5%22%20cy%3D%22179.1%22%20r%3D%220.65%22%20opacity%3D%220.65%22%2F%3E%3Ccircle%20cx%3D%22783.4%22%20cy%3D%2289.2%22%20r%3D%220.65%22%20opacity%3D%220.32%22%2F%3E%3Ccircle%20cx%3D%22883.1%22%20cy%3D%22326.1%22%20r%3D%220.65%22%20opacity%3D%220.31%22%2F%3E%3Ccircle%20cx%3D%22301.8%22%20cy%3D%22418.5%22%20r%3D%220.65%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%221240.9%22%20cy%3D%2226.2%22%20r%3D%220.9%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%221298.3%22%20cy%3D%22231.6%22%20r%3D%220.65%22%20opacity%3D%220.56%22%2F%3E%3Ccircle%20cx%3D%221569.3%22%20cy%3D%22297.2%22%20r%3D%220.4%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%22944.3%22%20cy%3D%22521.8%22%20r%3D%220.9%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22841.5%22%20cy%3D%22274.2%22%20r%3D%220.9%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%221047.7%22%20cy%3D%2292.6%22%20r%3D%220.65%22%20opacity%3D%220.63%22%2F%3E%3Ccircle%20cx%3D%22541.7%22%20cy%3D%22415.6%22%20r%3D%220.65%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%221363.7%22%20cy%3D%22515.6%22%20r%3D%220.65%22%20opacity%3D%220.31%22%2F%3E%3Ccircle%20cx%3D%221149.9%22%20cy%3D%22455.6%22%20r%3D%220.9%22%20opacity%3D%220.17%22%2F%3E%3Ccircle%20cx%3D%22109.5%22%20cy%3D%22378.7%22%20r%3D%221.2%22%20opacity%3D%220.65%22%2F%3E%3Ccircle%20cx%3D%221194.8%22%20cy%3D%22260.4%22%20r%3D%220.4%22%20opacity%3D%220.47%22%2F%3E%3Ccircle%20cx%3D%221396.1%22%20cy%3D%22266.2%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%2273.6%22%20cy%3D%22477.7%22%20r%3D%220.4%22%20opacity%3D%220.34%22%2F%3E%3Ccircle%20cx%3D%22232.9%22%20cy%3D%22318.7%22%20r%3D%220.65%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22272.0%22%20cy%3D%2247.4%22%20r%3D%220.9%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%22385.3%22%20cy%3D%22547.7%22%20r%3D%220.4%22%20opacity%3D%220.38%22%2F%3E%3Ccircle%20cx%3D%22406.4%22%20cy%3D%22153.2%22%20r%3D%220.4%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%221441.9%22%20cy%3D%22406.6%22%20r%3D%220.4%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22552.9%22%20cy%3D%22352.5%22%20r%3D%220.65%22%20opacity%3D%220.36%22%2F%3E%3Ccircle%20cx%3D%22400.2%22%20cy%3D%22507.2%22%20r%3D%220.4%22%20opacity%3D%220.34%22%2F%3E%3Ccircle%20cx%3D%22773.1%22%20cy%3D%22142.3%22%20r%3D%220.65%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%221588.3%22%20cy%3D%22177.1%22%20r%3D%221.2%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22439.2%22%20cy%3D%22339.6%22%20r%3D%220.65%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%2278.5%22%20cy%3D%22363.8%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%22457.9%22%20cy%3D%22479.3%22%20r%3D%220.65%22%20opacity%3D%220.33%22%2F%3E%3Ccircle%20cx%3D%221018.6%22%20cy%3D%22372.5%22%20r%3D%220.65%22%20opacity%3D%220.51%22%2F%3E%3Ccircle%20cx%3D%221054.7%22%20cy%3D%22503.0%22%20r%3D%220.65%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%221034.1%22%20cy%3D%22185.4%22%20r%3D%220.65%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%221171.8%22%20cy%3D%2254.1%22%20r%3D%220.4%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22281.0%22%20cy%3D%2279.3%22%20r%3D%220.65%22%20opacity%3D%220.64%22%2F%3E%3Ccircle%20cx%3D%22849.4%22%20cy%3D%22548.1%22%20r%3D%220.9%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%221319.5%22%20cy%3D%22289.1%22%20r%3D%220.9%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22541.9%22%20cy%3D%2269.1%22%20r%3D%221.2%22%20opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%221546.4%22%20cy%3D%22516.1%22%20r%3D%220.9%22%20opacity%3D%220.64%22%2F%3E%3Ccircle%20cx%3D%221547.6%22%20cy%3D%22482.8%22%20r%3D%220.65%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%2222.3%22%20cy%3D%22321.9%22%20r%3D%220.65%22%20opacity%3D%220.49%22%2F%3E%3C%2Fsvg%3E");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    opacity: .72;
+
+    mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 55%,
+        transparent 100%
+    );
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   METEOR LAYER
+   Behind the moon, birds and landscape.
+   ========================================== */
+
+#about .ag-night-meteors {
+    position: absolute;
+
+    inset: 0 0 auto 0;
+    height: 58%;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+/* A thin luminous trail.
+   No expensive blur or shadow effects. */
+
+#about .ag-meteor {
+    position: absolute;
+
+    width: 125px;
+    height: 1.3px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255,255,255,.08) 20%,
+        rgba(255,255,255,.45) 65%,
+        rgba(255,255,255,.9) 95%,
+        white 100%
+    );
+
+    transform-origin: right center;
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+/* Small meteor head. */
+
+#about .ag-meteor::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+    top: 50%;
+
+    width: 2.5px;
+    height: 2.5px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    transform: translateY(-50%);
+}
+
+/* Different locations and timings. */
+
+#about .ag-meteor-one {
+    top: 7%;
+    left: 39%;
+
+    --meteor-x: 290px;
+    --meteor-y: 227px;
+    --meteor-angle: 38deg;
+
+    animation: ag-meteor-flight 19s linear -17.5s infinite;
+    animation-play-state: paused;
+}
+
+#about .ag-meteor-two {
+    top: 5%;
+    left: 66%;
+
+    width: 90px;
+    height: 1px;
+
+    --meteor-x: 220px;
+    --meteor-y: 153px;
+    --meteor-angle: 35deg;
+
+    animation: ag-meteor-flight 31s linear -23s infinite;
+    animation-play-state: paused;
+}
+
+/* Only animate while About is visible. */
+
+#about.ag-night-playing .ag-meteor {
+    animation-play-state: running;
+}
+
+/* ==========================================
+   NATURAL SHOOTING STAR
+   Fast movement, gradual disappearance,
+   long invisible interval between appearances.
+   ========================================== */
+
+@keyframes ag-meteor-flight {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    1.5% {
+        opacity: .9;
+    }
+
+    5% {
+        opacity: .7;
+    }
+
+    8% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    100% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+}
+
+/* Mobile: one meteor only. */
+
+@media (max-width: 760px) {
+
+    #about .ag-meteor-one {
+        left: 18%;
+        width: 75px;
+
+        --meteor-x: 180px;
+        --meteor-y: 141px;
+    }
+
+    #about .ag-meteor-two {
+        display: none;
+        animation: none;
+    }
+
+    #about .ag-world::before {
+        opacity: .5;
+    }
+}
+
+/* Accessibility and performance diagnostic mode. */
+
+#about.ag-static .ag-meteor {
+    animation: none !important;
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-meteor {
+        animation: none !important;
+        opacity: 0;
+    }
+}
+
+
+
+/* CINEMATIC ASTRONOMY V2 */
+
+/* A single pre-rendered astronomical texture.
+   No particle engine and no animated star elements. */
+
+#about .ag-world::before {
+    content: "";
+    position: absolute;
+
+    inset: 0 0 auto 0;
+    height: 75%;
+
+    background:
+        url('/astronomy-v2/deep-sky.webp')
+        center top / 100% 100% no-repeat;
+
+    opacity: .84;
+
+    mask-image: none;
+    -webkit-mask-image: none;
+
+    pointer-events: none;
+}
+
+/* Meteor layer remains behind the moon
+   and the Moroccan landscape. */
+
+#about .ag-night-meteors {
+    position: absolute;
+
+    inset: 0 0 auto 0;
+    height: 63%;
+
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Pre-rendered optical meteor trail. */
+
+#about .ag-meteor {
+    position: absolute;
+
+    width: var(--meteor-size);
+    height: calc(var(--meteor-size) * .075);
+
+    border-radius: 0;
+
+    background:
+        url('/astronomy-v2/meteor.webp')
+        center / 100% 100% no-repeat;
+
+    transform-origin: right center;
+
+    opacity: 0;
+
+    filter: none;
+    box-shadow: none;
+
+    pointer-events: none;
+}
+
+/* Remove the previous artificial meteor head. */
+
+#about .ag-meteor::after {
+    content: none;
+}
+
+/* Primary shooting star */
+
+#about .ag-meteor-one {
+
+    top: 5%;
+    left: 29%;
+
+    --meteor-size: clamp(140px, 13vw, 240px);
+    --meteor-x: 24vw;
+    --meteor-y: 15vw;
+    --meteor-angle: 32deg;
+
+    animation:
+        ag-astronomical-meteor-v2
+        18s linear -15s infinite;
+
+    animation-play-state: paused;
+}
+
+/* Smaller, more distant meteor */
+
+#about .ag-meteor-two {
+
+    top: 3%;
+    left: 63%;
+
+    --meteor-size: clamp(85px, 8vw, 150px);
+    --meteor-x: 17vw;
+    --meteor-y: 11.5vw;
+    --meteor-angle: 34deg;
+
+    animation:
+        ag-astronomical-meteor-v2
+        29s linear -17s infinite;
+
+    animation-play-state: paused;
+}
+
+/* Active only while the scene is visible. */
+
+#about.ag-night-playing .ag-meteor {
+    animation-play-state: running;
+}
+
+/*
+   Rapid, uninterrupted diagonal travel.
+
+   The meteor is visible for approximately
+   one second, then remains invisible.
+
+   Transform and opacity only.
+*/
+
+@keyframes ag-astronomical-meteor-v2 {
+
+    0% {
+        transform:
+            translate3d(0,0,0)
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    1% {
+        opacity: .9;
+    }
+
+    2.5% {
+        opacity: 1;
+    }
+
+    4% {
+        opacity: .65;
+    }
+
+    6% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    100% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+}
+
+/* Mobile optimization */
+
+@media(max-width:760px) {
+
+    #about .ag-world::before {
+        background-size: cover;
+        opacity: .65;
+    }
+
+    #about .ag-meteor-one {
+
+        left: 15%;
+
+        --meteor-size: 95px;
+        --meteor-x: 45vw;
+        --meteor-y: 28vw;
+    }
+
+    #about .ag-meteor-two {
+        display: none;
+        animation: none;
+    }
+}
+
+/* Accessibility and diagnostics */
+
+#about.ag-static .ag-meteor {
+    animation: none !important;
+    opacity: 0;
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    #about .ag-meteor {
+        animation: none !important;
+        opacity: 0;
+    }
+}
+
+
+
+/* CINEMATIC METEOR V3 */
+
+#about .ag-night-meteors {
+    height: 65%;
+}
+
+/* Optical lighting is baked into the texture.
+   No browser-side blur, filters or shadows. */
+
+#about .ag-meteor {
+    width: var(--meteor-size);
+    height: calc(var(--meteor-size) * .125);
+
+    background:
+        url('/astronomy-v3/luminous-meteor.webp')
+        center / 100% 100% no-repeat;
+
+    border-radius: 0;
+    transform-origin: 91% 50%;
+
+    filter: none;
+    box-shadow: none;
+
+    opacity: 0;
+}
+
+#about .ag-meteor::after {
+    content: none;
+}
+
+/* Main cinematic meteor */
+
+#about .ag-meteor-one {
+    top: 6%;
+    left: 20%;
+
+    --meteor-size: clamp(180px, 19vw, 340px);
+    --meteor-x: 24vw;
+    --meteor-y: 15vw;
+    --meteor-angle: 32deg;
+
+    animation:
+        ag-luminous-meteor-v3
+        22s linear -20.5s infinite;
+
+    animation-play-state: paused;
+}
+
+/* Smaller, more distant meteor */
+
+#about .ag-meteor-two {
+    top: 3%;
+    left: 57%;
+
+    --meteor-size: clamp(100px, 12vw, 210px);
+    --meteor-x: 17vw;
+    --meteor-y: 11vw;
+    --meteor-angle: 33deg;
+
+    animation:
+        ag-luminous-meteor-v3
+        31s linear -19s infinite;
+
+    animation-play-state: paused;
+}
+
+#about.ag-night-playing .ag-meteor {
+    animation-play-state: running;
+}
+
+/* ==========================================
+   SLOW, CONTINUOUS CINEMATIC MOVEMENT
+   ========================================== */
+
+@keyframes ag-luminous-meteor-v3 {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    4% {
+        opacity: .45;
+    }
+
+    8% {
+        opacity: 1;
+    }
+
+    12% {
+        opacity: .85;
+    }
+
+    16% {
+        opacity: .95;
+    }
+
+    22% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+
+    100% {
+        transform:
+            translate3d(
+                var(--meteor-x),
+                var(--meteor-y),
+                0
+            )
+            rotate(var(--meteor-angle));
+
+        opacity: 0;
+    }
+}
+
+/* Mobile optimization */
+
+@media (max-width: 760px) {
+
+    #about .ag-meteor-one {
+        left: 12%;
+
+        --meteor-size: 130px;
+        --meteor-x: 45vw;
+        --meteor-y: 28vw;
+    }
+
+    #about .ag-meteor-two {
+        display: none;
+        animation: none;
+    }
+}
+
+/* Accessibility */
+
+#about.ag-static .ag-meteor {
+    animation: none !important;
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #about .ag-meteor {
+        animation: none !important;
+        opacity: 0;
+    }
+}
+
+
+
+/* REALISTIC METEOR TRAJECTORY V4 */
+
+#about .ag-night-meteors {
+    height: 65%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* Meteor movement and luminous trail
+   are controlled independently. */
+
+#about .ag-meteor {
+    position: absolute;
+
+    width: var(--meteor-size);
+    height: calc(var(--meteor-size) * .125);
+
+    margin-left: calc(var(--meteor-size) * -.91);
+
+    background: none;
+    border-radius: 0;
+
+    transform-origin: 91% 50%;
+
+    opacity: 0;
+    filter: none;
+    box-shadow: none;
+
+    pointer-events: none;
+}
+
+/* Existing pre-rendered luminous texture. */
+
+#about .ag-meteor::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        url('/astronomy-v3/luminous-meteor.webp')
+        center / 100% 100% no-repeat;
+
+    transform-origin: 91% 50%;
+
+    animation:
+        ag-realistic-trail-v4
+        var(--cycle)
+        linear
+        var(--delay)
+        infinite;
+
+    animation-play-state: paused;
+}
+
+#about .ag-meteor::after {
+    content: none;
+}
+
+/* PRIMARY METEOR
+   Upper left toward the middle. */
+
+#about .ag-meteor-one {
+    top: 4%;
+    left: 5%;
+
+    --meteor-size: clamp(160px, 18vw, 320px);
+
+    --travel-x: 45vw;
+    --travel-y: min(18vw, 25svh);
+    --angle: 24deg;
+
+    --cycle: 22s;
+    --delay: -1s;
+}
+
+/* SECONDARY METEOR
+   Slightly different trajectory and brightness. */
+
+#about .ag-meteor-two {
+    top: 0%;
+    left: 13%;
+
+    --meteor-size: clamp(90px, 11vw, 190px);
+
+    --travel-x: 40vw;
+    --travel-y: min(21vw, 29svh);
+    --angle: 28deg;
+
+    --cycle: 31s;
+    --delay: -17s;
+}
+
+/* Match the trail angle to the actual trajectory
+   on different screen dimensions. */
+
+@supports (rotate: atan2(1px, 1px)) {
+    #about .ag-meteor {
+        --angle: atan2(var(--travel-y), var(--travel-x));
+    }
+}
+
+#about .ag-meteor-one,
+#about .ag-meteor-two {
+    animation:
+        ag-realistic-meteor-v4
+        var(--cycle)
+        linear
+        var(--delay)
+        infinite;
+
+    animation-play-state: paused;
+}
+
+/* Both animations share the same timing. */
+
+#about.ag-night-playing .ag-meteor,
+#about.ag-night-playing .ag-meteor::before {
+    animation-play-state: running;
+}
+
+/* ==========================================
+   CONTINUOUS DIAGONAL FLIGHT
+
+   0–30%: visible movement
+   30–100%: invisible interval
+
+   Constant forward velocity.
+   No stopping between keyframes.
+   ========================================== */
+
+@keyframes ag-realistic-meteor-v4 {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(var(--angle));
+
+        opacity: 0;
+    }
+
+    2% {
+        opacity: .3;
+    }
+
+    5% {
+        opacity: .85;
+    }
+
+    9% {
+        opacity: 1;
+    }
+
+    14% {
+        opacity: .86;
+    }
+
+    18% {
+        opacity: .98;
+    }
+
+    22% {
+        opacity: .7;
+    }
+
+    26% {
+        opacity: .35;
+    }
+
+    30% {
+        transform:
+            translate3d(
+                var(--travel-x),
+                var(--travel-y),
+                0
+            )
+            rotate(var(--angle));
+
+        opacity: 0;
+    }
+
+    100% {
+        transform:
+            translate3d(
+                var(--travel-x),
+                var(--travel-y),
+                0
+            )
+            rotate(var(--angle));
+
+        opacity: 0;
+    }
+}
+
+/* ==========================================
+   LUMINOUS TRAIL EVOLUTION
+
+   The trail grows as the meteor becomes
+   brighter, then contracts as it burns out.
+   ========================================== */
+
+@keyframes ag-realistic-trail-v4 {
+
+    0% {
+        transform: scaleX(.25);
+    }
+
+    5% {
+        transform: scaleX(.65);
+    }
+
+    12% {
+        transform: scaleX(1);
+    }
+
+    20% {
+        transform: scaleX(1.12);
+    }
+
+    26% {
+        transform: scaleX(.8);
+    }
+
+    30%, 100% {
+        transform: scaleX(.4);
+    }
+}
+
+/* Mobile: one lightweight meteor. */
+
+@media (max-width: 760px) {
+
+    #about .ag-meteor-one {
+        top: 3%;
+        left: 3%;
+
+        --meteor-size: 135px;
+
+        --travel-x: 49vw;
+        --travel-y: 29vw;
+        --angle: 31deg;
+    }
+
+    #about .ag-meteor-two {
+        display: none;
+        animation: none;
+    }
+}
+
+/* Accessibility and static diagnostic mode. */
+
+#about.ag-static .ag-meteor,
+#about.ag-static .ag-meteor::before {
+    animation: none !important;
+    opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-meteor,
+    #about .ag-meteor::before {
+        animation: none !important;
+        opacity: 0;
+    }
+}
+
+
+
+/* NIGHT SKY LIGHTING V5 */
+
+/* Two luminous star groups.
+   Existing astronomical texture remains static. */
+
+#about .ag-night-meteors::before,
+#about .ag-night-meteors::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    opacity: .65;
+    z-index: 0;
+}
+
+/* First group */
+
+#about .ag-night-meteors::before {
+
+    background-image:
+        url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201600%20600%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22981.3393997052648%22%20cy%3D%22214.97459010187532%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.3633988687668923%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22981.3393997052648%22%20cy%3D%22214.97459010187532%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.9219422107239383%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22981.3393997052648%22%20cy%3D%22214.97459010187532%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9609711053619692%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22932.1125250094982%22%20cy%3D%2277.13273138329282%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.727511897050203%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22932.1125250094982%22%20cy%3D%2277.13273138329282%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.701435369742973%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22932.1125250094982%22%20cy%3D%2277.13273138329282%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3507176848714866%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22620.9054052658813%22%20cy%3D%22311.1048093433828%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%225.017136366941372%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22620.9054052658813%22%20cy%3D%22311.1048093433828%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.8669350668236415%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22620.9054052658813%22%20cy%3D%22311.1048093433828%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4334675334118208%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22503.7554174884338%22%20cy%3D%22387.0926522196827%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.8847143561808055%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22503.7554174884338%22%20cy%3D%22387.0926522196827%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.648408203531889%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22503.7554174884338%22%20cy%3D%22387.0926522196827%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.8242041017659445%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221040.6675551108888%22%20cy%3D%22357.114503583516%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.6001329829232827%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221040.6675551108888%22%20cy%3D%22357.114503583516%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4857902759561614%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221040.6675551108888%22%20cy%3D%22357.114503583516%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7428951379780807%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.4739498660276%22%20cy%3D%22164.52714527061167%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.469395812999787%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.4739498660276%22%20cy%3D%22164.52714527061167%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.411083321714164%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.4739498660276%22%20cy%3D%22164.52714527061167%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.705541660857082%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221106.78083068809%22%20cy%3D%22145.53822858724124%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.4756729034708775%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221106.78083068809%22%20cy%3D%22145.53822858724124%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.9860988019833585%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221106.78083068809%22%20cy%3D%22145.53822858724124%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9930494009916793%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221264.483321724969%22%20cy%3D%22315.0244246167597%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.249652926460143%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221264.483321724969%22%20cy%3D%22315.0244246167597%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.428373100834367%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221264.483321724969%22%20cy%3D%22315.0244246167597%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2141865504171836%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221312.0600602319928%22%20cy%3D%22237.9213028732799%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.6462776970713007%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221312.0600602319928%22%20cy%3D%22237.9213028732799%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0835872554693147%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221312.0600602319928%22%20cy%3D%22237.9213028732799%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0417936277346573%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221504.6476154303164%22%20cy%3D%22313.3950987044152%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.2083404965386264%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221504.6476154303164%22%20cy%3D%22313.3950987044152%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.8333374265935007%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221504.6476154303164%22%20cy%3D%22313.3950987044152%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9166687132967504%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221093.4337115252983%22%20cy%3D%22358.16249919475655%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.6350438199576605%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221093.4337115252983%22%20cy%3D%22358.16249919475655%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.077167897118663%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221093.4337115252983%22%20cy%3D%22358.16249919475655%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0385839485593316%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22437.8785295646349%22%20cy%3D%2290.36806039816943%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.475218310014099%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22437.8785295646349%22%20cy%3D%2290.36806039816943%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4144104628651994%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22437.8785295646349%22%20cy%3D%2290.36806039816943%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7072052314325997%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22839.1828776375058%22%20cy%3D%22247.00245751937308%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.992460792706744%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22839.1828776375058%22%20cy%3D%22247.00245751937308%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.2814061672609967%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22839.1828776375058%22%20cy%3D%22247.00245751937308%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1407030836304983%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2297.57582151328157%22%20cy%3D%22167.80125093415108%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.21744522197634%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2297.57582151328157%22%20cy%3D%22167.80125093415108%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.4099686982721944%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2297.57582151328157%22%20cy%3D%22167.80125093415108%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2049843491360972%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22984.4081400551005%22%20cy%3D%22268.3495780559457%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.164118703160724%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22984.4081400551005%22%20cy%3D%22268.3495780559457%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.379496401806128%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22984.4081400551005%22%20cy%3D%22268.3495780559457%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.189748200903064%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22333.41395915351086%22%20cy%3D%22121.84718805339587%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.6206764046371442%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22333.41395915351086%22%20cy%3D%22121.84718805339587%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0689579455069396%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22333.41395915351086%22%20cy%3D%22121.84718805339587%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0344789727534698%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221441.457459326597%22%20cy%3D%22314.33955958675114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.20999165465746%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221441.457459326597%22%20cy%3D%22314.33955958675114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.8342809455185485%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221441.457459326597%22%20cy%3D%22314.33955958675114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9171404727592742%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221254.9274404553908%22%20cy%3D%22244.04746607018254%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.5607019167544247%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221254.9274404553908%22%20cy%3D%22244.04746607018254%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.034686809573957%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221254.9274404553908%22%20cy%3D%22244.04746607018254%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0173434047869785%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.2585109797133%22%20cy%3D%22221.10346657922275%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.583590558629488%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.2585109797133%22%20cy%3D%22221.10346657922275%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.6191946049311357%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.2585109797133%22%20cy%3D%22221.10346657922275%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3095973024655678%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22885.3316916441458%22%20cy%3D%22257.1587574499624%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.799078694186691%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22885.3316916441458%22%20cy%3D%22257.1587574499624%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.742330682392395%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22885.3316916441458%22%20cy%3D%22257.1587574499624%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3711653411961975%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22359.02176902861106%22%20cy%3D%22380.4228770568806%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.8490005207581337%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22359.02176902861106%22%20cy%3D%22380.4228770568806%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.199428869004648%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22359.02176902861106%22%20cy%3D%22380.4228770568806%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.099714434502324%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22843.8100721305655%22%20cy%3D%22305.7454883567174%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.425041811692956%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22843.8100721305655%22%20cy%3D%22305.7454883567174%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3857381781102607%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22843.8100721305655%22%20cy%3D%22305.7454883567174%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.6928690890551303%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22791.7757272988902%22%20cy%3D%22291.1870722763987%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.629176870143808%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22791.7757272988902%22%20cy%3D%22291.1870722763987%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0738153543678903%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22791.7757272988902%22%20cy%3D%22291.1870722763987%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0369076771839452%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221414.1357196705662%22%20cy%3D%22316.8708886270392%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.7255723268793783%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221414.1357196705662%22%20cy%3D%22316.8708886270392%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.128898472502502%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221414.1357196705662%22%20cy%3D%22316.8708886270392%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.064449236251251%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.358726110099%22%20cy%3D%22288.32654762915735%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.3240115950683764%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.358726110099%22%20cy%3D%22288.32654762915735%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.8994351971819294%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.358726110099%22%20cy%3D%22288.32654762915735%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9497175985909647%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22889.9049571866306%22%20cy%3D%22228.3658425267747%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.0404307684212446%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22889.9049571866306%22%20cy%3D%22228.3658425267747%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.7373890105264256%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22889.9049571866306%22%20cy%3D%22228.3658425267747%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.8686945052632128%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22132.8538423142182%22%20cy%3D%2263.933938931219835%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.4502268289275504%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22132.8538423142182%22%20cy%3D%2263.933938931219835%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4001296165300288%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22132.8538423142182%22%20cy%3D%2263.933938931219835%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7000648082650144%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22291.97750752202404%22%20cy%3D%22322.4925516129259%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.845799839179148%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22291.97750752202404%22%20cy%3D%22322.4925516129259%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.6261713366737989%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22291.97750752202404%22%20cy%3D%22322.4925516129259%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.8130856683368994%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221497.1065289695835%22%20cy%3D%22327.57224526176606%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.885809218023779%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221497.1065289695835%22%20cy%3D%22327.57224526176606%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.7918909817278736%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221497.1065289695835%22%20cy%3D%22327.57224526176606%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3959454908639368%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22883.9844203810184%22%20cy%3D%22175.14587790487374%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.07901859829558%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22883.9844203810184%22%20cy%3D%22175.14587790487374%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.330867770454617%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22883.9844203810184%22%20cy%3D%22175.14587790487374%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1654338852273085%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221386.9489343191972%22%20cy%3D%22364.13217008910544%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.5540850500041605%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221386.9489343191972%22%20cy%3D%22364.13217008910544%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0309057428595203%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221386.9489343191972%22%20cy%3D%22364.13217008910544%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0154528714297602%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221171.2662303136785%22%20cy%3D%2273.3366576282931%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.160912738721237%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221171.2662303136785%22%20cy%3D%2273.3366576282931%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.377664422126421%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221171.2662303136785%22%20cy%3D%2273.3366576282931%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1888322110632106%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22564.8424411258288%22%20cy%3D%2240.653471821220066%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.3234541537616966%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22564.8424411258288%22%20cy%3D%2240.653471821220066%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.899116659292398%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22564.8424411258288%22%20cy%3D%2240.653471821220066%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.949558329646199%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221072.369279499097%22%20cy%3D%22240.36019123251776%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.409198329492763%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221072.369279499097%22%20cy%3D%22240.36019123251776%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.519541902567293%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221072.369279499097%22%20cy%3D%22240.36019123251776%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2597709512836466%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22324.94348339471117%22%20cy%3D%22196.52491950954098%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.099187114857482%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22324.94348339471117%22%20cy%3D%22196.52491950954098%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.3423926370614185%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22324.94348339471117%22%20cy%3D%22196.52491950954098%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1711963185307093%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22881.344863693554%22%20cy%3D%2274.89737404913764%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.3914067609181835%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22881.344863693554%22%20cy%3D%2274.89737404913764%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.5093752919532477%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22881.344863693554%22%20cy%3D%2274.89737404913764%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2546876459766239%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221327.723692461672%22%20cy%3D%22162.35642715645855%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.853733292675611%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221327.723692461672%22%20cy%3D%22162.35642715645855%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.6307047386717777%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221327.723692461672%22%20cy%3D%22162.35642715645855%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.8153523693358888%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221204.603847524785%22%20cy%3D%22249.337021399956%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.5171443458997746%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221204.603847524785%22%20cy%3D%22249.337021399956%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0097967690855856%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221204.603847524785%22%20cy%3D%22249.337021399956%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0048983845427928%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%3C%2Fsvg%3E");
+
+    animation:
+        ag-star-light-one
+        7s ease-in-out infinite;
+
+    animation-play-state: paused;
+}
+
+/* Second group: different luminosity rhythm */
+
+#about .ag-night-meteors::after {
+
+    background-image:
+        url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201600%20600%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22275.00286106450915%22%20cy%3D%22190.9537848326636%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.350523461005096%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22275.00286106450915%22%20cy%3D%22190.9537848326636%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.4860134062886265%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22275.00286106450915%22%20cy%3D%22190.9537848326636%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2430067031443133%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22525.3753049719019%22%20cy%3D%2226.338693667107407%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.059840040442029%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22525.3753049719019%22%20cy%3D%2226.338693667107407%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.319908594538302%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22525.3753049719019%22%20cy%3D%2226.338693667107407%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.159954297269151%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221017.6114828416946%22%20cy%3D%22130.1025176883881%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%225.080353504261703%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221017.6114828416946%22%20cy%3D%22130.1025176883881%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.903059145292402%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221017.6114828416946%22%20cy%3D%22130.1025176883881%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.451529572646201%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22871.0258751012595%22%20cy%3D%22307.80053191556476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.875139473319912%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22871.0258751012595%22%20cy%3D%22307.80053191556476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.7857939847542355%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22871.0258751012595%22%20cy%3D%22307.80053191556476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3928969923771177%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22376.64597222635877%22%20cy%3D%22129.47920061240495%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.5841947073184857%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22376.64597222635877%22%20cy%3D%22129.47920061240495%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.048111261324849%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22376.64597222635877%22%20cy%3D%22129.47920061240495%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0240556306624244%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.7476496931937%22%20cy%3D%22253.7060673354385%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.7036062451482192%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.7476496931937%22%20cy%3D%22253.7060673354385%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.544917854370411%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.7476496931937%22%20cy%3D%22253.7060673354385%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7724589271852055%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.3389897977895%22%20cy%3D%22300.97288880392887%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.9792170596989305%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.3389897977895%22%20cy%3D%22300.97288880392887%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.702409748399389%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221293.3389897977895%22%20cy%3D%22300.97288880392887%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.8512048741996945%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221282.1923131560584%22%20cy%3D%2247.18672739557926%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.339756876852826%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221282.1923131560584%22%20cy%3D%2247.18672739557926%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.479861072487329%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221282.1923131560584%22%20cy%3D%2247.18672739557926%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2399305362436646%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22557.447363824478%22%20cy%3D%22330.472908127386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.093748964651527%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22557.447363824478%22%20cy%3D%22330.472908127386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.767856551229444%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22557.447363824478%22%20cy%3D%22330.472908127386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.883928275614722%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22841.8276085113179%22%20cy%3D%22237.8228093356554%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.4315539305249634%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22841.8276085113179%22%20cy%3D%22237.8228093356554%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.9608879602999791%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22841.8276085113179%22%20cy%3D%22237.8228093356554%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.9804439801499896%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22244.89254398051722%22%20cy%3D%22337.06482796906084%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.7752258340191127%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22244.89254398051722%22%20cy%3D%22337.06482796906084%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.1572719051537788%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22244.89254398051722%22%20cy%3D%22337.06482796906084%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0786359525768894%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.3287519302738%22%20cy%3D%22254.80966520769252%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.613209666753675%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.3287519302738%22%20cy%3D%22254.80966520769252%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4932626667163857%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22613.3287519302738%22%20cy%3D%22254.80966520769252%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7466313333581929%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22404.2596009671301%22%20cy%3D%2234.59474522148052%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.6276534159334295%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22404.2596009671301%22%20cy%3D%2234.59474522148052%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.644373380533388%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22404.2596009671301%22%20cy%3D%2234.59474522148052%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.322186690266694%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22357.20272934219986%22%20cy%3D%22215.61310844977854%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%225.03857056702212%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22357.20272934219986%22%20cy%3D%22215.61310844977854%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.879183181155497%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22357.20272934219986%22%20cy%3D%22215.61310844977854%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4395915905777485%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22923.1530801406835%22%20cy%3D%2253.61138973584255%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.822881818579869%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22923.1530801406835%22%20cy%3D%2253.61138973584255%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.7559324677599255%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22923.1530801406835%22%20cy%3D%2253.61138973584255%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3779662338799628%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221493.395499996197%22%20cy%3D%22204.68319456184386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.033099973931891%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221493.395499996197%22%20cy%3D%22204.68319456184386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.304628556532509%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221493.395499996197%22%20cy%3D%22204.68319456184386%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1523142782662545%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221022.1191697311715%22%20cy%3D%22255.41419353457553%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.7513917776300323%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221022.1191697311715%22%20cy%3D%22255.41419353457553%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.1436524443600184%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221022.1191697311715%22%20cy%3D%22255.41419353457553%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0718262221800092%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2254.39957029351899%22%20cy%3D%2270.54990228054481%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%225.183914429239856%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2254.39957029351899%22%20cy%3D%2270.54990228054481%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.962236816708489%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%2254.39957029351899%22%20cy%3D%2270.54990228054481%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.4811184083542446%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221439.4156898915403%22%20cy%3D%22258.4888605016907%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.10542355052779%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221439.4156898915403%22%20cy%3D%22258.4888605016907%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.3459563145873084%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221439.4156898915403%22%20cy%3D%22258.4888605016907%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.1729781572936542%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221462.9481600570145%22%20cy%3D%22290.6962032664114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.337046627487493%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221462.9481600570145%22%20cy%3D%22290.6962032664114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3354552157071389%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221462.9481600570145%22%20cy%3D%22290.6962032664114%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.6677276078535694%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.717500753105%22%20cy%3D%2275.87182900975009%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.511670971385371%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.717500753105%22%20cy%3D%2275.87182900975009%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.578097697934498%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221247.717500753105%22%20cy%3D%2275.87182900975009%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.289048848967249%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221027.5887979950905%22%20cy%3D%22281.5730490329424%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.652690225176151%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221027.5887979950905%22%20cy%3D%22281.5730490329424%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.6586801286720867%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221027.5887979950905%22%20cy%3D%22281.5730490329424%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.3293400643360433%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22739.876481722212%22%20cy%3D%22316.94469375361274%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.2778562861536376%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22739.876481722212%22%20cy%3D%22316.94469375361274%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.444489306373507%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22739.876481722212%22%20cy%3D%22316.94469375361274%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.2222446531867535%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.606420619384%22%20cy%3D%2224.3966127127514%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%223.543185399661904%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.606420619384%22%20cy%3D%2224.3966127127514%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.0246773712353736%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221188.606420619384%22%20cy%3D%2224.3966127127514%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.0123386856176868%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221250.013454933177%22%20cy%3D%2253.421419779729476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.7804533887021226%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221250.013454933177%22%20cy%3D%2253.421419779729476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.5888305078297842%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221250.013454933177%22%20cy%3D%2253.421419779729476%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%220.7944152539148921%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221135.3383359583408%22%20cy%3D%22355.34772673416035%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%224.1498833346173525%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.035%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221135.3383359583408%22%20cy%3D%22355.34772673416035%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%222.37136190549563%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.12%22%2F%3E%0A%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%221135.3383359583408%22%20cy%3D%22355.34772673416035%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20r%3D%221.185680952747815%22%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20fill%3D%22%23ffffff%22%20opacity%3D%22.95%22%2F%3E%0A%20%20%20%20%20%20%20%20%3C%2Fsvg%3E");
+
+    animation:
+        ag-star-light-two
+        11s ease-in-out -4s infinite;
+
+    animation-play-state: paused;
+}
+
+#about.ag-night-playing .ag-night-meteors::before,
+#about.ag-night-playing .ag-night-meteors::after {
+    animation-play-state: running;
+}
+
+@keyframes ag-star-light-one {
+
+    0%, 100% { opacity: .35; }
+    25%      { opacity: .85; }
+    45%      { opacity: .55; }
+    70%      { opacity: 1; }
+
+}
+
+@keyframes ag-star-light-two {
+
+    0%, 100% { opacity: .85; }
+    20%      { opacity: .4; }
+    48%      { opacity: 1; }
+    75%      { opacity: .5; }
+
+}
+
+/* Meteors appear above the luminous stars. */
+
+#about .ag-meteor {
+    z-index: 1;
+}
+
+/* Bright atmospheric ignition.
+   Keep the existing upper-left trajectory. */
+
+@keyframes ag-realistic-meteor-v4 {
+
+    0% {
+        transform:
+            translate3d(0, 0, 0)
+            rotate(var(--angle));
+
+        opacity: 0;
+    }
+
+    .6% {
+        opacity: .85;
+    }
+
+    2% {
+        opacity: 1;
+    }
+
+    8% {
+        opacity: .95;
+    }
+
+    14% {
+        opacity: .8;
+    }
+
+    19% {
+        opacity: 1;
+    }
+
+    24% {
+        opacity: .65;
+    }
+
+    28% {
+        opacity: .25;
+    }
+
+    30%, 100% {
+        transform:
+            translate3d(
+                var(--travel-x),
+                var(--travel-y),
+                0
+            )
+            rotate(var(--angle));
+
+        opacity: 0;
+    }
+}
+
+/* Static and reduced-motion modes */
+
+#about.ag-static .ag-night-meteors::before,
+#about.ag-static .ag-night-meteors::after {
+    animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-night-meteors::before,
+    #about .ag-night-meteors::after {
+        animation: none !important;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    #about .ag-night-meteors::after {
+        animation: none;
+    }
+
+}
+
+
+
+/* REFINED ABOUT TYPOGRAPHY V1 */
+
+#about .ag-words {
+    left: 12%;
+    top: 22%;
+    width: 55%;
+
+    animation: none !important;
+    transform: none;
+    opacity: 1;
+}
+
+#about .ag-words h2 {
+    display: block;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(38px, 4.3vw, 76px);
+    font-weight: 400;
+
+    line-height: 1.12;
+    letter-spacing: -.055em;
+
+    color: #f5f5f3;
+
+    margin: 0;
+    overflow: visible;
+}
+
+/* Clean, consistent alignment. */
+
+#about .ag-words h2 > .ag-title-line {
+    display: block;
+    visibility: visible;
+
+    padding: 0;
+    margin: 0;
+
+    opacity: 1;
+    transform: none;
+}
+
+#about .ag-words h2 > .ag-title-secondary {
+    color: #c4c4c4;
+    margin-top: .12em;
+}
+
+/* Lightweight one-time cinematic entrance. */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    #about.ag-title-revealed .ag-title-line {
+        animation:
+            ag-refined-title-enter
+            .8s cubic-bezier(.22,1,.36,1)
+            both;
+    }
+
+    #about.ag-title-revealed .ag-title-secondary {
+        animation-delay: .12s;
+    }
+}
+
+@keyframes ag-refined-title-enter {
+
+    from {
+        transform: translate3d(0,14px,0);
+        opacity: .45;
+    }
+
+    to {
+        transform: translate3d(0,0,0);
+        opacity: 1;
+    }
+}
+
+/* Mobile typography */
+
+@media (max-width: 760px) {
+
+    #about .ag-words {
+        left: 7%;
+        top: 19%;
+        width: 76%;
+    }
+
+    #about .ag-words h2 {
+        font-size: clamp(27px,6.5vw,48px);
+        letter-spacing: -.045em;
+    }
+}
+
+#about.ag-static .ag-title-line {
+    animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #about .ag-title-line {
+        animation: none !important;
+    }
+}
+
+
+
+/* LIVING TYPOGRAPHY V2 */
+
+#about .ag-words {
+    opacity: 1;
+    animation: none !important;
+}
+
+#about .ag-words h2 {
+    animation: ag-title-breathe 9s ease-in-out infinite;
+    animation-play-state: paused;
+}
+
+/* Continuous floating motion */
+
+@keyframes ag-title-breathe {
+    0%, 100% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform: translate3d(0, -5px, 0);
+    }
+}
+
+/* Subtle luminosity variation */
+
+#about .ag-words h2 > span {
+    animation: ag-title-moonlight 6s ease-in-out infinite !important;
+    animation-play-state: paused !important;
+}
+
+#about .ag-words h2 > span:nth-child(2) {
+    animation-delay: -3s !important;
+}
+
+@keyframes ag-title-moonlight {
+    0%, 100% {
+        opacity: .84;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* Reuse the existing night sky visibility controller */
+
+#about.ag-night-playing .ag-words h2 {
+    animation-play-state: running;
+}
+
+#about.ag-night-playing .ag-words h2 > span {
+    animation-play-state: running !important;
+}
+
+/* Accessibility and performance diagnostics */
+
+#about.ag-static .ag-words h2,
+#about.ag-static .ag-words h2 > span {
+    animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #about .ag-words h2,
+    #about .ag-words h2 > span {
+        animation: none !important;
+        opacity: 1;
+    }
+}
+
+
+
+/* CONTINUOUS TYPOGRAPHY V3 */
+
+/* Disable conflicting previous animations. */
+
+#about.ag-heading-live .ag-words {
+    animation: none !important;
+    opacity: 1;
+}
+
+#about.ag-heading-live .ag-words h2 > span {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+/* One continuous animated typography layer. */
+
+#about.ag-heading-live .ag-words h2 {
+    animation:
+        ag-heading-atmosphere
+        8s
+        ease-in-out
+        infinite !important;
+
+    animation-play-state: paused !important;
+}
+
+#about.ag-heading-live.ag-heading-playing
+.ag-words h2 {
+    animation-play-state: running !important;
+}
+
+/* Organic movement within the landscape. */
+
+@keyframes ag-heading-atmosphere {
+
+    0%, 100% {
+        transform: translate3d(0, 0, 0);
+        opacity: .85;
+    }
+
+    25% {
+        transform: translate3d(8px, -8px, 0);
+        opacity: .94;
+    }
+
+    50% {
+        transform: translate3d(0, -16px, 0);
+        opacity: 1;
+    }
+
+    75% {
+        transform: translate3d(-8px, -8px, 0);
+        opacity: .94;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about.ag-heading-live .ag-words h2 {
+        animation: none !important;
+        opacity: 1;
+        transform: none;
+    }
+}
+
+#about.ag-heading-live.ag-static .ag-words h2 {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+}
+
+
+
+/* ABOUT TYPEWRITER MOTION */
+
+/* Override previous floating typography effects. */
+
+#about.ag-typewriter .ag-words,
+#about.ag-typewriter .ag-words h2,
+#about.ag-typewriter .ag-words h2 span {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+}
+
+#about.ag-typewriter .ag-words {
+    left: 12%;
+    top: 22%;
+    width: 58%;
+}
+
+#about.ag-typewriter .ag-words h2 {
+    display: block;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(32px, 4.1vw, 72px);
+    font-weight: 400;
+
+    line-height: 1.15;
+    letter-spacing: -.055em;
+
+    margin: 0;
+    overflow: visible;
+
+    color: #f5f5f3;
+}
+
+/* Permanent first line */
+
+#about.ag-typewriter .ag-type-fixed {
+    display: block !important;
+    visibility: visible !important;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Animated second line.
+   Reserve space to prevent layout shifts. */
+
+#about.ag-typewriter .ag-type-row {
+    display: block !important;
+    visibility: visible !important;
+
+    min-height: 1.2em;
+    margin: .12em 0 0;
+    padding: 0;
+
+    color: #c9c9cb;
+}
+
+#about.ag-typewriter .ag-type-text {
+    display: inline !important;
+    visibility: visible !important;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Thin blinking cursor */
+
+#about.ag-typewriter .ag-type-text::after {
+    content: "";
+
+    display: inline-block;
+
+    width: .025em;
+    min-width: 2px;
+    height: .9em;
+
+    margin-left: .07em;
+
+    vertical-align: -.05em;
+
+    background: #f5f5f3;
+
+    opacity: 0;
+}
+
+/* Continuous cursor animation */
+
+#about.ag-typewriter.ag-typing-active
+.ag-type-text::after {
+    animation: ag-about-cursor .85s step-end infinite;
+}
+
+@keyframes ag-about-cursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+    #about.ag-typewriter .ag-words {
+        left: 7%;
+        top: 19%;
+        width: 86%;
+    }
+
+    #about.ag-typewriter .ag-words h2 {
+        font-size: clamp(20px, 5.4vw, 42px);
+        letter-spacing: -.045em;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about.ag-typewriter .ag-type-text::after {
+        animation: none !important;
+        opacity: 0;
+    }
+}
+
+
+
+/* MOROCCAN HERITAGE TYPOGRAPHY */
+
+#about.ag-typewriter .ag-words {
+    left: 12%;
+    top: 22%;
+    width: 60%;
+}
+
+#about.ag-typewriter .ag-words h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
+    font-size: clamp(38px, 4.6vw, 78px);
+    font-weight: 500;
+
+    line-height: 1.06;
+    letter-spacing: -.035em;
+
+    color: #f2efe6;
+
+    font-synthesis: none;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+}
+
+/* Permanent first line */
+
+#about.ag-typewriter .ag-type-fixed {
+    font-family: inherit;
+    font-weight: 500;
+    font-style: normal;
+
+    color: #f2efe6;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Continuously animated second line */
+
+#about.ag-typewriter .ag-type-row {
+    font-family: inherit;
+    font-weight: 500;
+    font-style: italic;
+
+    color: #d4d0c7;
+
+    margin-top: .14em;
+    min-height: 1.25em;
+
+    letter-spacing: -.025em;
+    white-space: nowrap;
+}
+
+#about.ag-typewriter .ag-type-text {
+    font-family: inherit;
+    font-style: italic;
+    font-weight: inherit;
+}
+
+/* Elegant, thin typing cursor */
+
+#about.ag-typewriter .ag-type-text::after {
+    width: 1.5px;
+    min-width: 1.5px;
+
+    height: .76em;
+    margin-left: .09em;
+
+    vertical-align: -.025em;
+
+    background: #e4ded0;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+
+    #about.ag-typewriter .ag-words {
+        left: 9%;
+        width: 66%;
+    }
+
+    #about.ag-typewriter .ag-words h2 {
+        font-size: clamp(34px, 5.2vw, 58px);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+    #about.ag-typewriter .ag-words {
+        left: 7%;
+        top: 19%;
+        width: 86%;
+    }
+
+    #about.ag-typewriter .ag-words h2 {
+        font-size: clamp(23px, 6vw, 44px);
+        line-height: 1.12;
+    }
+
+    #about.ag-typewriter .ag-type-row {
+        margin-top: .16em;
+    }
+
+}
+
+
+
+/* ANCIENT MANUSCRIPT TYPOGRAPHY */
+
+#about.ag-typewriter .ag-words h2 {
+
+    font-family: 'Almendra', Georgia, serif;
+
+    font-size: clamp(35px, 4.4vw, 76px);
+    font-weight: 400;
+
+    line-height: 1.12;
+    letter-spacing: -.025em;
+
+    color: #e9e3d5;
+
+    font-synthesis: none;
+    font-kerning: normal;
+}
+
+/* Ancient handwritten title */
+
+#about.ag-typewriter .ag-type-fixed {
+
+    font-family: inherit;
+    font-weight: 400;
+    font-style: normal;
+
+    color: #e9e3d5;
+}
+
+/* Manuscript-style animated writing */
+
+#about.ag-typewriter .ag-type-row {
+
+    font-family: inherit;
+    font-weight: 400;
+    font-style: italic;
+
+    font-size: .94em;
+    letter-spacing: -.015em;
+
+    color: #c9c3b7;
+
+    margin-top: .15em;
+    min-height: 1.3em;
+}
+
+#about.ag-typewriter .ag-type-text {
+
+    font-family: inherit;
+    font-weight: 400;
+    font-style: italic;
+}
+
+/* Subtle ornamental detail */
+
+#about.ag-typewriter .ag-words::before {
+
+    content: "";
+
+    display: block;
+
+    width: 65px;
+    height: 12px;
+
+    margin-bottom: 18px;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 18'%3E%3Cg fill='none' stroke='%23d5c8af' stroke-width='1'%3E%3Cpath d='M0 9H37M63 9H100M50 0L63 9 50 18 37 9Z M50 4L57 9 50 14 43 9Z'/%3E%3C/g%3E%3C/svg%3E")
+    center / contain no-repeat;
+
+    opacity: .7;
+}
+
+/* Delicate typing cursor */
+
+#about.ag-typewriter .ag-type-text::after {
+
+    width: 1.5px;
+    min-width: 1.5px;
+
+    height: .85em;
+
+    background: #dfd5c0;
+
+    margin-left: .1em;
+}
+
+/* Mobile typography */
+
+@media (max-width: 760px) {
+
+    #about.ag-typewriter .ag-words h2 {
+        font-size: clamp(24px, 6vw, 44px);
+    }
+
+    #about.ag-typewriter .ag-words::before {
+        width: 45px;
+        margin-bottom: 12px;
+    }
+}
+
+
+
+/* ANCIENT INK ANIMATION */
+
+/* Remove the modern digital cursor completely. */
+
+#about.ag-typewriter .ag-type-text::after {
+    content: none !important;
+    display: none !important;
+    animation: none !important;
+}
+
+/* Freshly written manuscript lettering. */
+
+#about.ag-typewriter.ag-typing-active
+.ag-type-text > .ag-fresh-ink {
+
+    display: inline !important;
+
+    font: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+
+    animation:
+        ag-ancient-ink-settle
+        100ms ease-out both !important;
+}
+
+/* Gentle appearance of fresh ink. */
+
+@keyframes ag-ancient-ink-settle {
+
+    0% {
+        opacity: .35;
+    }
+
+    40% {
+        opacity: .8;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about.ag-typewriter.ag-typing-active
+    .ag-type-text > .ag-fresh-ink {
+        animation: none !important;
+        opacity: 1 !important;
+    }
+
+}
+
+
+/* REFINED MANUSCRIPT SIZE */
+
+#about.ag-typewriter .ag-words h2 {
+    font-size: clamp(28px, 3vw, 54px);
+    line-height: 1.15;
+    letter-spacing: -.025em;
+}
+
+#about.ag-typewriter .ag-type-row {
+    font-size: .85em;
+    margin-top: .18em;
+}
+
+@media (max-width: 760px) {
+    #about.ag-typewriter .ag-words h2 {
+        font-size: clamp(20px, 5vw, 36px);
+    }
+
+    #about.ag-typewriter .ag-type-row {
+        font-size: .88em;
+    }
+}
+
+
+
+/* MANUSCRIPT AUTHOR NOTE V1 */
+
+#about .ag-note.ag-preview {
+    display: block;
+    color: #e9e3d5;
+    background: transparent;
+}
+
+/* Balanced editorial composition */
+
+#about .ag-author-layout {
+    display: grid;
+
+    grid-template-columns: minmax(0, 670px) auto;
+
+    align-items: center;
+    justify-content: start;
+
+    gap: clamp(35px, 7vw, 130px);
+
+    width: 100%;
+}
+
+/* Author introduction */
+
+#about .ag-author-copy {
+    min-width: 0;
+}
+
+/* Traditional ornament and chapter label */
+
+#about .ag-author-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-bottom: 18px;
+
+    color: #b8ad99;
+}
+
+#about .ag-author-ornament {
+    width: 27px;
+    height: 27px;
+
+    flex-shrink: 0;
+
+    stroke-width: .8;
+    opacity: .85;
+}
+
+#about .ag-author-eyebrow span {
+    font-family: 'Almendra', Georgia, serif;
+
+    font-size: 12px;
+    font-weight: 400;
+
+    text-transform: uppercase;
+    letter-spacing: .19em;
+
+    color: inherit;
+}
+
+/* Antique manuscript typography */
+
+#about .ag-note.ag-preview .ag-author-description {
+    max-width: 670px;
+
+    font-family: 'Almendra', Georgia, serif;
+    font-size: clamp(20px, 1.65vw, 31px);
+    font-weight: 400;
+    font-style: normal;
+
+    line-height: 1.5;
+    letter-spacing: -.015em;
+
+    color: #e1dace;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Remove the conventional circular button */
+
+#about .ag-note.ag-preview .ag-author-link {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 22px;
+
+    width: max-content;
+    height: auto;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 10px 0 13px;
+    margin: 0;
+
+    border: 0;
+    border-radius: 0;
+
+    background: transparent !important;
+    box-shadow: none;
+
+    color: #e9e3d5;
+
+    font-family: 'Almendra', Georgia, serif;
+    font-size: clamp(20px, 1.6vw, 29px);
+    font-weight: 400;
+    font-style: italic;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    transform: none;
+
+    transition: color .35s ease;
+}
+
+/* Fine manuscript underline */
+
+#about .ag-note.ag-preview .ag-author-link::before {
+    content: none;
+}
+
+#about .ag-note.ag-preview .ag-author-link::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 1px;
+
+    background: currentColor;
+
+    opacity: .35;
+
+    transform: scaleX(.65);
+    transform-origin: left center;
+
+    transition:
+        transform .55s cubic-bezier(.22,1,.36,1),
+        opacity .35s ease;
+}
+
+/* Delicate arrow */
+
+#about .ag-note.ag-preview .ag-author-link svg {
+    width: 19px;
+    height: 19px;
+
+    flex-shrink: 0;
+
+    transition:
+        transform .45s cubic-bezier(.22,1,.36,1);
+}
+
+@media (hover: hover) {
+
+    #about .ag-note.ag-preview .ag-author-link:hover {
+        color: #fff4df;
+        transform: none;
+    }
+
+    #about .ag-author-link:hover::after {
+        transform: scaleX(1);
+        opacity: .9;
+    }
+
+    #about .ag-author-link:hover svg {
+        transform: translate3d(3px,-3px,0);
+    }
+
+}
+
+#about .ag-author-link:focus-visible {
+    outline: 1px solid #e1dace;
+    outline-offset: 6px;
+}
+
+/* Responsive manuscript layout */
+
+@media (max-width: 900px) {
+
+    #about .ag-author-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    #about .ag-note.ag-preview .ag-author-description {
+        max-width: 580px;
+        font-size: clamp(18px, 3vw, 25px);
+    }
+
+    #about .ag-note.ag-preview .ag-author-link {
+        font-size: 21px;
+    }
+
+    #about .ag-author-eyebrow {
+        margin-bottom: 10px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-author-link,
+    #about .ag-author-link::after,
+    #about .ag-author-link svg {
+        transition: none !important;
+    }
+
+}
+
+
+
+/* LIVING AUTHOR MANUSCRIPT V1 */
+
+#about .ag-author-description {
+    position: relative;
+    overflow: visible;
+    white-space: normal;
+}
+
+/* Accessible full text */
+
+#about .ag-author-sr {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* Preserve the geometry of the completed paragraph */
+
+#about .ag-author-ink,
+#about .ag-author-chunk,
+#about .ag-author-word,
+#about .ag-author-glyph {
+
+    display: inline;
+
+    font: inherit;
+    letter-spacing: inherit;
+
+    margin: 0;
+    padding: 0;
+}
+
+#about .ag-author-word {
+    white-space: nowrap;
+}
+
+/* Individual ink characters */
+
+#about .ag-author-glyph {
+    position: relative;
+
+    color: inherit;
+
+    transition: color 100ms ease-out;
+}
+
+#about .ag-author-glyph[data-ink-hidden] {
+    color: transparent !important;
+    text-shadow: none !important;
+}
+
+/* Antique feather quill follows the writing */
+
+#about .ag-author-glyph[data-ink-tip]::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: calc(100% - 3px);
+    bottom: -.06em;
+
+    width: 36px;
+    height: 43px;
+
+    background:
+        url("data:image/svg+xml,%0A%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%20%20%20%20%20viewBox%3D%220%200%2040%2048%22%3E%0A%0A%20%20%20%20%3Cpath%0A%20%20%20%20%20%20%20%20d%3D%22M5%2043%0A%20%20%20%20%20%20%20%20%20%20%20C13%2029%2020%2013%2035%203%0A%20%20%20%20%20%20%20%20%20%20%20C38%2016%2029%2029%2015%2034%0A%20%20%20%20%20%20%20%20%20%20%20L5%2043Z%22%0A%20%20%20%20%20%20%20%20fill%3D%22%23c8bda5%22%0A%20%20%20%20%20%20%20%20fill-opacity%3D%22.85%22%0A%20%20%20%20%2F%3E%0A%0A%20%20%20%20%3Cpath%0A%20%20%20%20%20%20%20%20d%3D%22M5%2043%20Q18%2020%2035%203%22%0A%20%20%20%20%20%20%20%20fill%3D%22none%22%0A%20%20%20%20%20%20%20%20stroke%3D%22%23f4ead6%22%0A%20%20%20%20%20%20%20%20stroke-width%3D%221%22%0A%20%20%20%20%2F%3E%0A%0A%20%20%20%20%3Cg%20fill%3D%22none%22%0A%20%20%20%20%20%20%20stroke%3D%22%23746b5e%22%0A%20%20%20%20%20%20%20stroke-width%3D%22.65%22%3E%0A%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M13%2031L12%2023%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M17%2025L17%2017%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M22%2019L23%2011%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M15%2032L26%2026%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M19%2025L31%2019%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M25%2017L35%2012%22%2F%3E%0A%0A%20%20%20%20%3C%2Fg%3E%0A%0A%20%20%20%20%3Cpath%0A%20%20%20%20%20%20%20%20d%3D%22M5%2043L3%2047%22%0A%20%20%20%20%20%20%20%20stroke%3D%22%23e9dfcc%22%0A%20%20%20%20%20%20%20%20stroke-width%3D%221.3%22%0A%20%20%20%20%20%20%20%20stroke-linecap%3D%22round%22%0A%20%20%20%20%2F%3E%0A%0A%3C%2Fsvg%3E%0A")
+        center / contain no-repeat;
+
+    opacity: .9;
+
+    z-index: 4;
+    pointer-events: none;
+}
+
+#about .ag-author-glyph[data-ink-tip="start"]::after {
+    left: -3px;
+}
+
+/* Mobile */
+
+@media (max-width: 760px) {
+
+    #about .ag-author-glyph[data-ink-tip]::after {
+        width: 27px;
+        height: 33px;
+    }
+
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-author-glyph {
+        transition: none;
+        color: inherit !important;
+    }
+
+    #about .ag-author-glyph::after {
+        display: none !important;
+    }
+
+}
+
+
+
+/* LIVING PARCHMENT V2 */
+
+#about .ag-note.ag-preview {
+    background: transparent;
+}
+
+/* The actual manuscript surface. */
+
+#about .ag-author-layout {
+
+    position: relative;
+
+    box-sizing: border-box;
+
+    width: min(100%, 1180px);
+    margin-inline: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) auto;
+
+    align-items: center;
+
+    gap: clamp(24px, 4vw, 70px);
+
+    padding:
+        clamp(18px, 1.6vw, 30px)
+        clamp(25px, 3vw, 55px);
+
+    background-color: #d8c8a7;
+
+    background-image:
+
+        url('/manuscript-v2/paper.svg'),
+
+        radial-gradient(
+            ellipse at 48% 40%,
+            rgba(255, 249, 226, .45),
+            transparent 80%
+        ),
+
+        linear-gradient(
+            105deg,
+            #bca783 0%,
+            #e2d4b6 18%,
+            #dfd0af 65%,
+            #c4b18b 100%
+        );
+
+    background-repeat:
+        repeat,
+        no-repeat,
+        no-repeat;
+
+    border: 1px solid #a89471;
+
+    border-radius: 2px 5px 3px 2px;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.18),
+        inset 0 0 30px rgba(91,61,29,.12);
+
+    color: #33271b;
+}
+
+/* Delicate engraved border */
+
+#about .ag-author-layout::before {
+
+    content: "";
+
+    position: absolute;
+    inset: 7px;
+
+    border: 1px solid rgba(90,65,35,.20);
+
+    pointer-events: none;
+}
+
+/* Author chapter label */
+
+#about .ag-author-eyebrow {
+
+    color: #795c39;
+
+    margin-bottom: 9px;
+    gap: 10px;
+}
+
+#about .ag-author-ornament {
+
+    width: 23px;
+    height: 23px;
+}
+
+#about .ag-author-label-ink {
+
+    font-family: 'Almendra', Georgia, serif;
+    font-size: 11px;
+    letter-spacing: .16em;
+}
+
+/* Dark ink printed on parchment */
+
+#about .ag-note.ag-preview
+.ag-author-description {
+
+    max-width: 720px;
+
+    font-family: 'Almendra', Georgia, serif;
+
+    font-size: clamp(20px, 1.5vw, 27px);
+    font-weight: 400;
+
+    line-height: 1.38;
+    letter-spacing: -.01em;
+
+    color: #342719;
+
+    text-shadow: .2px .2px rgba(60,42,25,.20);
+
+    margin: 0;
+}
+
+/* Keep letter positions stable while writing. */
+
+#about .ag-author-glyph {
+
+    color: inherit !important;
+
+    opacity: 1;
+
+    transition: opacity 110ms ease-out;
+}
+
+#about .ag-author-glyph[data-ink-hidden] {
+
+    color: inherit !important;
+    opacity: 0;
+
+    text-shadow: none !important;
+}
+
+#about .ag-author-eyebrow .ag-author-glyph {
+
+    font: inherit;
+    letter-spacing: inherit;
+}
+
+/* Remove the previous feather cursor completely. */
+
+#about .ag-author-glyph[data-ink-tip]::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Independent traditional writing pen. */
+
+#about .ag-writing-pen {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 0;
+    height: 0;
+
+    opacity: 0;
+
+    pointer-events: none;
+    z-index: 10;
+
+    transition:
+        transform 65ms linear,
+        opacity 150ms ease;
+}
+
+#about .ag-writing-pen[data-visible] {
+    opacity: 1;
+}
+
+#about .ag-writing-pen.ag-pen-line-jump {
+    transition: opacity 100ms ease;
+}
+
+#about .ag-writing-pen::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 72px;
+    height: 78px;
+
+    /* Align the actual nib with the ink. */
+
+    left: -7.4px;
+    top: -70.6px;
+
+    background:
+        url('/manuscript-v2/qalam.svg')
+        center / contain no-repeat;
+
+    transform-origin: 10.26% 90.48%;
+
+    animation:
+        ag-pen-pressure 420ms ease-in-out infinite;
+}
+
+@keyframes ag-pen-pressure {
+
+    0%, 100% {
+        transform: rotate(-1.3deg);
+    }
+
+    50% {
+        transform: rotate(1.3deg);
+    }
+}
+
+#about .ag-writing-pen:not([data-visible])::before {
+    animation-play-state: paused;
+}
+
+/* Refined manuscript navigation */
+
+#about .ag-note.ag-preview .ag-author-link {
+
+    color: #64472b;
+
+    font-size: clamp(18px, 1.3vw, 24px);
+    font-style: italic;
+
+    padding-bottom: 9px;
+}
+
+#about .ag-note.ag-preview .ag-author-link:hover {
+    color: #2c1d10;
+}
+
+#about .ag-author-link:focus-visible {
+    outline-color: #64472b;
+}
+
+/* Responsive parchment layout */
+
+@media (max-width: 900px) {
+
+    #about .ag-author-layout {
+
+        grid-template-columns: 1fr;
+
+        gap: 13px;
+
+        padding: 19px 23px;
+    }
+
+    #about .ag-note.ag-preview
+    .ag-author-description {
+
+        font-size: clamp(18px, 3vw, 23px);
+    }
+
+    #about .ag-writing-pen::before {
+
+        width: 58px;
+        height: 63px;
+
+        left: -6px;
+        top: -57px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-writing-pen {
+        display: none;
+    }
+
+    #about .ag-author-glyph {
+        opacity: 1 !important;
+        transition: none;
+    }
+}
+
+
+
+/* INTEGRATED DARK MANUSCRIPT V3 */
+
+/* Remove the separate parchment card completely. */
+
+#about .ag-note.ag-preview {
+    background: transparent !important;
+}
+
+#about .ag-author-layout {
+
+    background: transparent !important;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    color: #e5e0d6;
+}
+
+/* Ancient paper grain blended into the main background.
+   Soft edges prevent the appearance of a rectangular card. */
+
+#about .ag-author-layout::before {
+
+    content: "";
+
+    position: absolute;
+    inset: -20px -40px;
+
+    border: none;
+
+    background:
+        url('/manuscript-v2/dark-grain.svg')
+        repeat;
+
+    background-size: 280px 200px;
+
+    opacity: .38;
+
+    mask-image: radial-gradient(
+        ellipse at center,
+        #000 15%,
+        rgba(0,0,0,.8) 45%,
+        transparent 78%
+    );
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Keep the writing above the subtle paper texture. */
+
+#about .ag-author-copy {
+    position: relative;
+    z-index: 1;
+}
+
+/* Muted historical ornament and chapter label. */
+
+#about .ag-author-eyebrow {
+    color: #a8a398;
+}
+
+#about .ag-author-ornament {
+    opacity: .85;
+}
+
+/* Ivory ink directly on the dark background. */
+
+#about .ag-note.ag-preview .ag-author-description {
+
+    color: #e4dfd5;
+
+    font-family: 'Almendra', Georgia, serif;
+    font-weight: 400;
+
+    font-size: clamp(20px, 1.5vw, 27px);
+
+    line-height: 1.45;
+    letter-spacing: -.01em;
+
+    text-shadow: none;
+}
+
+/* Elegant manuscript navigation. */
+
+#about .ag-note.ag-preview .ag-author-link {
+
+    color: #c8c1b5;
+
+    background: transparent !important;
+
+    z-index: 1;
+}
+
+#about .ag-note.ag-preview .ag-author-link:hover {
+    color: #f5efe3;
+}
+
+#about .ag-author-link:focus-visible {
+    outline-color: #e4dfd5;
+}
+
+/* Preserve the animated traditional pen. */
+
+#about .ag-writing-pen {
+    z-index: 10;
+}
+
+@media (max-width: 760px) {
+
+    #about .ag-author-layout::before {
+        inset: -10px;
+    }
+
+    #about .ag-note.ag-preview .ag-author-description {
+        font-size: clamp(18px, 4.5vw, 23px);
+    }
+}
+
+
+
+/* ENGRAVED QALAM V4 */
+
+#about .ag-writing-pen::before {
+
+    width: 88px;
+    height: 97.25px;
+
+    /* Align the nib with the writing position. */
+
+    left: -1.85px;
+    top: -95.5px;
+
+    background:
+        url('/manuscript-v2/engraved-qalam.webp')
+        center / contain no-repeat;
+
+    transform-origin: 2.1% 98.2%;
+
+    animation:
+        ag-engraved-pen-pressure
+        500ms ease-in-out infinite;
+
+    filter: none;
+}
+
+@keyframes ag-engraved-pen-pressure {
+
+    0%, 100% {
+        transform: rotate(-1deg);
+    }
+
+    50% {
+        transform: rotate(1deg);
+    }
+}
+
+#about .ag-writing-pen:not([data-visible])::before {
+    animation-play-state: paused;
+}
+
+@media (max-width: 760px) {
+
+    #about .ag-writing-pen::before {
+
+        width: 64px;
+        height: 70.73px;
+
+        left: -1.35px;
+        top: -69.45px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #about .ag-writing-pen::before {
+        animation: none;
+    }
+}
+
+
+
+/* TRUE STROKE CALLIGRAPHY */
+
+#about .ag-author-layout {
+
+    background: transparent !important;
+
+    border: none;
+    box-shadow: none;
+}
+
+#about .ag-note.ag-preview
+.ag-author-description {
+
+    width: 100%;
+
+    max-width: 720px;
+
+    color: #e4dfd5;
+
+    overflow: visible;
+}
+
+#about .ag-calligraphy {
+
+    display: block;
+
+    width: 100%;
+
+    color: #e4dfd5;
+
+    overflow: visible;
+}
+
+#about .ag-note.ag-preview
+.ag-calligraphy-svg {
+
+    display: block;
+
+    width: 100% !important;
+    height: auto !important;
+
+    max-width: none;
+
+    overflow: visible;
+
+    margin: 0;
+
+    pointer-events: none;
+}
+
+#about .ag-calligraphy-svg path {
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#about .ag-calligraphy-svg image {
+
+    pointer-events: none;
+}
+
+/* Keep the author's chapter label readable. */
+
+#about .ag-author-label-ink
+.ag-author-glyph {
+
+    opacity: 1 !important;
+    color: inherit !important;
+}
+
+/* Prevent the previous cursor from appearing. */
+
+#about .ag-writing-pen {
+    display: none !important;
+}
+
+
+
+/* AUTHOR MANUSCRIPT POSITION */
+
+#about .ag-author-layout {
+    position: relative;
+    top: 50px;
+}
+
+@media (max-width: 760px) {
+    #about .ag-author-layout {
+        top: 22px;
+    }
+}
+
+
+
+/* REFINED AUTHOR POSITION */
+
+#about .ag-author-layout {
+    top: 75px;
+}
+
+@media (max-width: 760px) {
+    #about .ag-author-layout {
+        top: 32px;
+    }
+}
+

@@ -1,0 +1,109 @@
+
+/* =========================================
+   MINIMAL HERO TYPOGRAPHY
+   ========================================= */
+
+#home .role {
+  position: absolute;
+  left: 67%;
+  right: auto;
+  bottom: 43%;
+  width: 32%;
+  text-align: left;
+  color: #fff;
+}
+
+.clean-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(20px, 2.6vw, 64px);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1.2;
+  white-space: nowrap;
+  min-height: 1.2em;
+  animation: titleEntrance 1s cubic-bezier(.22,1,.36,1) both;
+}
+
+.clean-cursor {
+  display: inline-block;
+  width: 0.045em;
+  min-width: 2px;
+  height: 0.95em;
+  margin-left: 0.09em;
+  vertical-align: -0.09em;
+  background: currentColor;
+  animation: cleanBlink 0.9s ease-in-out infinite;
+}
+
+.clean-cursor.writing {
+  animation: none;
+  opacity: 1;
+}
+
+@keyframes cleanBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes titleEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#home .role small {
+  display: block;
+  margin-top: 18px;
+  font-family: monospace;
+  font-size: clamp(12px, 0.95vw, 20px);
+  font-weight: 400;
+  letter-spacing: 0.055em;
+  opacity: 0.9;
+}
+
+.clean-accessible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 760px), (max-aspect-ratio: 6/5) {
+  #home .role {
+    left: auto;
+    right: 5%;
+    bottom: 27%;
+    width: 90%;
+    text-align: right;
+  }
+
+  .clean-title {
+    font-size: clamp(20px, 6vw, 36px);
+  }
+
+  #home .role small {
+    margin-top: 10px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clean-title {
+    animation: none;
+  }
+
+  .clean-cursor {
+    display: none;
+  }
+}

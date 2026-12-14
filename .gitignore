@@ -47,3 +47,13 @@ next-env.d.ts
 # Certificates / private keys
 *.pem
 *.key
+
+dist/
+.env*
+*.log
+*backup*/
+.*backup*/
+*.bak
+*.local.*
+scripts/local/
+hero-design-audit.txt
