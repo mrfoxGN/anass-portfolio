@@ -17,6 +17,12 @@ import WorkShowcase from './WorkShowcase'
 
 function App(){
 
+ // Resolve direct section links after React mounts the Vite page.
+ useEffect(() => {
+   const id = window.location.hash.slice(1)
+   if (id) document.getElementById(id === "projects" ? "work" : id)?.scrollIntoView()
+ }, [])
+
  // FLUID SCROLL V2
  useEffect(() => {
 
